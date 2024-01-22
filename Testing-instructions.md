@@ -1,0 +1,30 @@
+# Loading the mod
+
+- Stellaris launcher should not show <!> warning icon, for the version.
+- Leader-making edict and core assembly edict are visible, if you have the Paragons DLC
+- Mod settings edict is visible in edict menu
+
+# Leader-making feature
+All this is WIP.
+
+**Expectations**
+
+- UI should not have any "ERROR" graphics anywhere
+- No gaps between trait icons
+- All tooltips are filled out
+- Traits requiring a subclass should show which subclass is required
+
+**Instructions**
+
+Start a not-ironman game with the Paragons and Synthetic Ascension DLCs.
+
+1. console command: `skill 10` this will make all your leaders level 10
+2. Open the leader assembly window via the edict
+3. Select "scientist", "explorer"
+4. Try assembling a skill lvl 10 leader with any destiny trait. Pick some other traits.
+5. Assemble the leader and verify it was created with the traits & class that you picked
+
+
+# Other features
+
+TBD
