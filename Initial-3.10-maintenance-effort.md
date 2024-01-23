@@ -19,3 +19,28 @@ There is code in the mod that refers to these subclasses. So we will have to dro
 # Leader-maker lets players add subclasses, but mod doesnt support adding them all
 
 We will most likely need to add support for letting players pick the subclasses in the leader-maker. It would not be fair to hide game content just because the current 3.9 code only has GUI elements for a few subclasses.
+
+----
+
+# Work log & Thoughts
+
+## Jan 22, 2024
+
+Big refactoring under way. I am working on putting in the 4 subclasses for the 3 leader classes. I'm starting with the Commander class.
+
+There is a lot of tech debt in the localisations files. Lots of things needing to be renamed. Fortunately, once they are all said and done, they can be copied to all the other languages' folders.
+
+The tooltips for the leader subclasses show that there are some considerations for the bonuses of the subclasses. If I'm adding new subclasses, they may have to have bonuses and costs set. Or just copy from the earlier subclasses for now..
+
+VSCode with the cwtools extension is fantastic. VSCode is a beast in terms of search and replace. It is SO handy with all the stuff that needs to be renamed.
+
+Stellaris GUI work is a little weird but not too bad to pick up. It uses a window system with X and Y coordinates for location, and integers for width and height. Then elements within the box get their own XY coordinates. If we want a grid then we have to calculate the next position of an item in a row. There is some Stellaris math that's helpful, we can use `@[ somevar <operation> anothervar]` to calculate things.
+
+I am thinking of taking all the GUI vars out of the `.gui` files and putting them into a single constants declaration file. It's a bit awkward to scroll up and down the entire .gui file to find a var.
+
+One very cool thing is there is an entire Korean translation in the original mod. It makes me think the author is Korean, as no other translations were included.
+
+Jumping into refurbishing this mod has been pretty exciting. There is a LOT of repeated code, and I'm wishing for little scripts on the side to help auto-generate stuff. I started a spreadsheet for tracking effects names, for each trait. I am not sure if I want to write any scripts now, but for future maintenance, some python scripts will really help. Probably a spreadsheet is enough.
+
+I'm also dreaming of a tool to extract all the variables from a translation file into a spreadsheet, so that a translator can use the sheet to add their preferred language's translations.
+
