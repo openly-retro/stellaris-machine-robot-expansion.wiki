@@ -32,7 +32,7 @@ There is a lot of tech debt in the localisations files. Lots of things needing t
 
 The tooltips for the leader subclasses show that there are some considerations for the bonuses of the subclasses. If I'm adding new subclasses, they may have to have bonuses and costs set. Or just copy from the earlier subclasses for now..
 
-VSCode with the cwtools extension is fantastic. VSCode is a beast in terms of search and replace. It is SO handy with all the stuff that needs to be renamed.
+VSCode with the cwtools extension is fantastic. VSCode is a beast in terms of search and replace. It is SO handy with all the stuff that needs to be renamed. And the cwtools extension gives me so many hints that I'd never pick up on my own. This PDX script absolutely needed an extension because it is custom-made. Without the extension ... *who am I??*
 
 Stellaris GUI work is a little weird but not too bad to pick up. It uses a window system with X and Y coordinates for location, and integers for width and height. Then elements within the box get their own XY coordinates. If we want a grid then we have to calculate the next position of an item in a row. There is some Stellaris math that's helpful, we can use `@[ somevar <operation> anothervar]` to calculate things.
 
