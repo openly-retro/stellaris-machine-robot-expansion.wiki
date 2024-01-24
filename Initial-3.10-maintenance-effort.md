@@ -44,3 +44,10 @@ Jumping into refurbishing this mod has been pretty exciting. There is a LOT of r
 
 I'm also dreaming of a tool to extract all the variables from a translation file into a spreadsheet, so that a translator can use the sheet to add their preferred language's translations.
 
+## Jan 23, 2024
+
+I have been searching the code for exactly how does clicking on a subclass button in the leader-maker GUI cause the subclass picker window to "go away" and reveal the trait pickers underneath. I suspect it has something to do with the dummy button effect somehow resetting the position of the window. I wonder if there is a way to dynamically "hide" (move the window to an invisible place) the window in an effect. I am worried about this hidden functionality (if it is a hidden functionality) being deprecated in a future version of Stellaris and then we will be caught off guard.
+
+I spent time carefully searching all of the mod's files but didn't find anything that explicitly resets the subclass picker window when a button is pressed.
+
+Renaming the GUI sizing variables to say "row" or "column" was very helpful in understanding where things are in the layout. https://github.com/openly-retro/stellaris-machine-robot-expansion/commit/ac637714465ec09d3d37cd49ada4677310dd6cc9 
