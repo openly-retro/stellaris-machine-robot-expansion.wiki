@@ -1,0 +1,39 @@
+This guide shows how to use git, this repository, and Stellaris to get changes from this mod, and start developing.
+
+If you are brand new to git, I strongly recommend reading and following the steps here, in the [Hello world exercise](https://docs.github.com/en/get-started/quickstart/hello-world). You might be used to the "Hello world" scenario but this is a really basic exercise that teaches the fundamentals of git. Namely, how to pull a branch, make a branch, commit some code, and push your changes.
+
+1. Subscribe to the Machines & Robot Expansion on Steam. Let Steam download the mod
+2. Find where the mod is installed. It will be under `\SteamLibrary\steamapps\workshop\content\281990\2441507863`
+3. Open your terminal app (Windows Powershell, etc) and change directory to get to the mod folder
+4. Once you are in the mod folder, type `git status`
+5. If it says `Fatal: Not a git repository` then that's fine.
+6. Type `git init`
+7. Type `git remote add origin git@github.com:openly-retro/stellaris-machine-robot-expansion.git`
+8. Type `git fetch`. Git will download some data, like what branches there are, commits, etc. You'll see lines like "Enumerating objects..."
+9. If you don't already have an ssh key set up, follow first ["Creating an SSH key"](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key) and then ["Adding an SSH key to your account"](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account). SSH keys are how you will authenticate with Github, meaning, you don't have to type your password over and over.
+
+Congrats! you are set up.
+
+## Get the latest changes
+
+If you just want to track what's the latest here and try it out, do:
+`git checkout compatibility_3.10`
+
+That will put you on that branch. Every so often you can do `git pull` which will load new code changes automatically.
+
+## Make a branch and start contributing
+
+Go to the open issues and look around. Maybe there's something of interest for you to start on. Look at the homepage of this wiki for instructions on how to find something to work on.
+
+1. Make sure you are on the `compatibility_3.10` branch. (this info might change in the future)
+2. Think of a branch name appropriate for the issue. Type `git checkout -b <name_of_the_branch>`. Use underscores, don't use spaces. `checkout -b` means to branch off of wherever compatibility_3.10 is at.
+3. Make some code changes!
+
+## Commit often
+
+What does this mean? It means instead of collecting a huge amount of changes, and then use the `git commit` command to lock them in, commit smaller change sets. 
+When you have made a commit, you can then send it to the code repository.
+
+**BEFORE YOU COMMIT ANYTHING!**
+1. Type `git status`. Make sure you are on the branch you are working on, and not `main`. If you see output like `On branch main` when you type git status, switch back to your branch. You do not want to make commits while you are on the `main` branch.
+2. If you followed the tutorial then you know how to make a commit, and push it.
