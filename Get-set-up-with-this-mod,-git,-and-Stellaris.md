@@ -17,7 +17,7 @@ Congrats! you are set up.
 ## Get the latest changes
 
 If you just want to track what's the latest here and try them out in game, do:
-`git checkout compatibility_3.10`, then `git pull`
+`git checkout 3.0a_alpha`, then `git pull`
 
 That will put you on that branch. Every so often you can do `git pull` which will load new code changes automatically.
 
@@ -25,8 +25,8 @@ That will put you on that branch. Every so often you can do `git pull` which wil
 
 Go to the open issues and look around. Maybe there's something of interest for you to start on. Look at the homepage of this wiki for instructions on how to find something to work on.
 
-1. Make sure you are on the `compatibility_3.10` branch. (this info might change in the future)
-2. Think of a branch name appropriate for the issue. Type `git checkout -b <name_of_the_branch>`. Use underscores, don't use spaces. `checkout -b` means to branch off of wherever compatibility_3.10 is at.
+1. Make sure you are on the `3.0a_alpha` branch. (this info might change in the future)
+2. Think of a branch name appropriate for the issue. Type `git checkout -b <name_of_the_branch>`. Use underscores, don't use spaces. `checkout -b` means to branch off of wherever the 3.0a alpha branch is at.
 3. Make some code changes!
 
 ## Commit often
@@ -37,6 +37,19 @@ When you have made a commit, you can then send it to the code repository.
 **BEFORE YOU COMMIT ANYTHING!**
 1. Type `git status`. Make sure you are on the branch you are working on, and not `main`. If you see output like `On branch main` when you type git status, switch back to your branch. You do not want to make commits while you are on the `main` branch.
 2. If you followed the tutorial then you know how to make a commit, and push it.
+
+## Rebase
+
+Let's say you check out the `3.0a_alpha` branch and then you do `git checkout -b various_gui_fixes`. You make some commits, take a break for a week, come back, and you find that the 3.0a alpha branch had a bunch of changes, and you should get your `various_gui_fixes` branch up to date with the 3.0a alpha branch. Maybe someone else did some work and merged it to the 3.0a alpha branch. You want to be up to date.
+
+How to rebase:
+1. Know the name of the branch you based your new branch from. In this case it's `3.0a_alpha`
+2. `git checkout 3.0a_alpha`
+3. `git pull`
+4. `git checkout various_gui_fixes`
+5. `git rebase 3.0a_alpha`
+
+Now either things will go fine -- git will say the refs were updated, or you might get a conflict. In which case it's time to **ask for help** if you are not familiar with this scenario. Also read [Resolving Merge conflicts after a rebase](https://docs.github.com/en/get-started/using-git/resolving-merge-conflicts-after-a-git-rebase)
 
 ## Code tools to help you
 
