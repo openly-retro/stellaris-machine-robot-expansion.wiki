@@ -24,6 +24,14 @@ Start a not-ironman game with the Paragons and Synthetic Ascension DLCs.
 4. Try assembling a skill lvl 10 leader with any destiny trait. Pick some other traits.
 5. Assemble the leader and verify it was created with the traits & class that you picked
 
+# World-machines
+
+Planet blocker should not permit Auto-machine world decision to be started.
+
+1. Start game, give self resources and `research_all_technologies`
+2. Open homeworld, check that there is one blocker
+2. Open homeworld, go to decision panel, choose Auto Machine World decision
+3. It should not be possible to enact the decision
 
 # Other features
 
