@@ -59,4 +59,10 @@ Tweaking the GUI is less of a daunting experience now. It is a bit overwhelming 
 
 Maybe even a vanilla trait scraper... but I would need a parser for that. I don't feel like writing one, or using cwtools' parser bc even though it's amazing, it's written in F# which I have no motivation to learn right now.
 
-https://media.discordapp.net/attachments/1200293433441538068/1200314047518752788/image.png?ex=65c5ba91&is=65b34591&hm=632167cda09bf4a903f22ba5a79d7ba39fccf0efffec017c08e6b54e9cdfc6f6&=&format=webp&quality=lossless&width=526&height=553 
+Need tools especially given the scale of everything. Tooltips for all the traits are duplicated across leader-builder, core-modifying.. the potential for typos on all that data is huge.
+
+Core modifying screen looks tidy now. 
+![](https://media.discordapp.net/attachments/1200293433441538068/1200314047518752788/image.png?ex=65c5ba91&is=65b34591&hm=632167cda09bf4a903f22ba5a79d7ba39fccf0efffec017c08e6b54e9cdfc6f6&=&format=webp&quality=lossless&width=526&height=553 )
+
+Leader-building GUI is tidy also. and 100% functional even though a lot of the tooltips are broken.
+![](https://media.discordapp.net/attachments/676376359513227304/1200293433223421992/image.png?ex=65c5a75e&is=65b3325e&hm=f5a1ce2a379f79c86ad8a74fe6da7d64da22f398b780ec005f40ef29d26b1e9a&=&format=webp&quality=lossless&width=682&height=553)
