@@ -1,6 +1,6 @@
 This guide shows how to use git, this repository, and Stellaris to get changes from this mod, and start developing.
 
-If you are brand new to git, I strongly recommend reading and following the steps here, in the [Hello world exercise](https://docs.github.com/en/get-started/quickstart/hello-world). You might be used to the "Hello world" scenario but this is a really basic exercise that teaches the fundamentals of git. Namely, how to pull a branch, make a branch, commit some code, and push your changes.
+If you are brand new to git, I strongly recommend reading and following the steps here, in the [Hello world exercise](https://docs.github.com/en/get-started/quickstart/hello-world). You might be used to the "Hello world" scenario but this is a really basic exercise that teaches the fundamentals of git. Namely, how to pull a branch, make a branch, commit some code, and push your changes. Go and do it and power up and then come back ASAP to get started :)
 
 1. Subscribe to the Machines & Robot Expansion on Steam. Let Steam download the mod
 2. Find where the mod is installed. It will be under `\SteamLibrary\steamapps\workshop\content\281990\2441507863`
@@ -37,3 +37,9 @@ When you have made a commit, you can then send it to the code repository.
 **BEFORE YOU COMMIT ANYTHING!**
 1. Type `git status`. Make sure you are on the branch you are working on, and not `main`. If you see output like `On branch main` when you type git status, switch back to your branch. You do not want to make commits while you are on the `main` branch.
 2. If you followed the tutorial then you know how to make a commit, and push it.
+
+## Code tools to help you
+
+I highly recommend VS Code. It is great with search and replace. It also has two game-changing plugins. Go to the Extensions page and look for "CWTools - Paradox Language Services". This is a plugin from the community that will do syntax checking on your Stellaris code. Also get `24's Stellaris YAML Syntax` plugin.
+
+VS Code can also help you commit code to your git branches and sync the changes with this repository. It is a nice IDE for working on Stellaris code.
