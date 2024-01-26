@@ -66,3 +66,5 @@ Core modifying screen looks tidy now.
 
 Leader-building GUI is tidy also. and 100% functional even though a lot of the tooltips are broken.
 ![](https://media.discordapp.net/attachments/676376359513227304/1200293433223421992/image.png?ex=65c5a75e&is=65b3325e&hm=f5a1ce2a379f79c86ad8a74fe6da7d64da22f398b780ec005f40ef29d26b1e9a&=&format=webp&quality=lossless&width=682&height=553)
+
+Interesting that the icons are all black, on top of a green or red background!
