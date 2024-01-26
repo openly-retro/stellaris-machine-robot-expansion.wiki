@@ -1,5 +1,9 @@
 These docs will be for modders to be able to extend certain features, and maintain this mod with new releases of Stellaris (hopefully).
 
+# Get started
+
+[Get set up with git, Stellaris, and this mod](https://github.com/openly-retro/stellaris-machine-robot-expansion/wiki/Get-set-up-with-this-mod,-git,-and-Stellaris)
+
 # How issues are organized
 
 Milestones: There are a few milestones. Sort them alphabetically. At the time of this writing (Jan 25, 2024), the milestones are incremental groups of work leading up to a usable Steam release, and then a stable 3.10 release.
