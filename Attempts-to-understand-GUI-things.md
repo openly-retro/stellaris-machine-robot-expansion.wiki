@@ -11,3 +11,5 @@ https://discord.com/channels/378985949373399040/492401034573119488/9261078466413
 https://discord.com/channels/378985949373399040/492401034573119488/1108740640088535070
 ![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/e7686b6c-88ad-4a80-b513-7c1625d3bb9d)
 
+# How the subclass picker works
+Note that 'GFX_xvcv_mdlc_leader_making_choose_subclass_box_bg' has no size. It is a sprite, sized to match the leader-making GUI window. No actual size is defined in the code. The subclass picker icons are simply spaced out across the black background of the sprite to make it look like they are inside it.
