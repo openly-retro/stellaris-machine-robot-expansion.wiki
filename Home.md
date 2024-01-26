@@ -29,6 +29,8 @@ When the milestones are all complete, then we merge that into `main` and share w
 A milestone branch can have several sub-branches. The strategy is tackle issues for the milestone, make branches for them, and then merge requests to the milestone branch once the work is done.
 
 ## Current branches
-Main: Contains the original 3.9 version of the mod. Contributors shouldn't try to make changes to this.
+[Main](https://github.com/openly-retro/stellaris-machine-robot-expansion/tree/main): Contains the original 3.9 version of the mod. Contributors shouldn't try to make changes to this.
 
-tiny_expac_update_3.10: A copy of the mod here, which was an attempt by someone to take out the leader stuff and let folks play with the machine server worlds and all other features. [https://steamcommunity.com/sharedfiles/filedetails/?id=3127082025](Machine & Robot Tiny Expansion Update 3.10.*)
+[3.0a_alpha](https://github.com/openly-retro/stellaris-machine-robot-expansion/tree/3.0a_alpha): Make branches from here, and tackle issues related to that milestone.
+
+[tiny_expac_update_3.10](https://github.com/openly-retro/stellaris-machine-robot-expansion/tree/tiny_expac_update_3.10): A copy of the mod here, which was an attempt by someone to take out the leader stuff and let folks play with the machine server worlds and all other features. The reason it is a branch in this repository was to be able to compare the changes that mod author made against the original mod. This mod author avoided needing to update the leader-making feature by simply removing the edict. But we are doing things differently here. [Machine & Robot Tiny Expansion Update 3.10.*](https://steamcommunity.com/sharedfiles/filedetails/?id=3127082025)
