@@ -37,3 +37,8 @@ will have to go.
     subclass_admiral_aggressor  -> X (subclass_commander_admiral) <- dupes
     subclass_admiral_none       -> subclass_commander_none  <- check for dupes
     subclass_admiral_tactician  -> subclass_commander_admiral
+
+
+Names for a group of modders dedicated to reviving old mods:
+
+Stellaris Mod Resupply (or Refurbishing) Fleet: (SMRF)
