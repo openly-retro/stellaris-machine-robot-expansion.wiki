@@ -51,3 +51,12 @@ I have been searching the code for exactly how does clicking on a subclass butto
 I spent time carefully searching all of the mod's files but didn't find anything that explicitly resets the subclass picker window when a button is pressed.
 
 Renaming the GUI sizing variables to say "row" or "column" was very helpful in understanding where things are in the layout. https://github.com/openly-retro/stellaris-machine-robot-expansion/commit/ac637714465ec09d3d37cd49ada4677310dd6cc9 
+
+
+## Jan 25, 2024
+
+Tweaking the GUI is less of a daunting experience now. It is a bit overwhelming re-ordering all the traits by hand. I think it's worth it to make tools to generate code for different sections of the GUI, to manage effects, etc. Using python would be a cinch. Format strings and do simple substitution inside. Going to need a data source however. Probably the easiest approach is a spreadsheet. Put all traits, class, subclass, has_paragon_dlc, etc.
+
+Maybe even a vanilla trait scraper... but I would need a parser for that. I don't feel like writing one, or using cwtools' parser bc even though it's amazing, it's written in F# which I have no motivation to learn right now.
+
+https://media.discordapp.net/attachments/1200293433441538068/1200314047518752788/image.png?ex=65c5ba91&is=65b34591&hm=632167cda09bf4a903f22ba5a79d7ba39fccf0efffec017c08e6b54e9cdfc6f6&=&format=webp&quality=lossless&width=526&height=553 
