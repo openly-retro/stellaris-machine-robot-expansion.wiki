@@ -1,10 +1,19 @@
-# Loading the mod
+# Automated tests
+
+There are some Python scripts that automatically generate script used in the mod's files.
+
+1. Ensure pytest is installed in your system
+2. From the mod root folder, run `pytest .\mre_code_tools\`
+3. All tests should pass
+
+# Manual tests
+## Loading the mod
 
 - Stellaris launcher should not show <!> warning icon, for the version.
 - Leader-making edict and core assembly edict are visible, if you have the Paragons DLC
 - Mod settings edict is visible in edict menu
 
-# Leader-making feature
+## Leader-making feature
 All this is WIP.
 
 **Expectations**
@@ -24,7 +33,7 @@ Start a not-ironman game with the Paragons and Synthetic Ascension DLCs.
 4. Try assembling a skill lvl 10 leader with any destiny trait. Pick some other traits.
 5. Assemble the leader and verify it was created with the traits & class that you picked
 
-# World-machines
+## World-machines
 
 Planet blocker should not permit Auto-machine world decision to be started.
 
@@ -33,6 +42,6 @@ Planet blocker should not permit Auto-machine world decision to be started.
 2. Open homeworld, go to decision panel, choose Auto Machine World decision
 3. It should not be possible to enact the decision
 
-# Other features
+## Other features
 
 TBD
