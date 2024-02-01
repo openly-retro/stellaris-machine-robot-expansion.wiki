@@ -2,7 +2,7 @@
 
 There are some Python scripts that automatically generate script used in the mod's files.
 
-1. Ensure pytest is installed in your system
+1. `pip install pyyaml pytest`
 2. From the mod root folder, run `pytest -vv .\mre_code_tools\`
 3. All tests should pass
 
