@@ -42,3 +42,38 @@ will have to go.
 Names for a group of modders dedicated to reviving old mods:
 
 Stellaris Mod Resupply (or Refurbishing) Fleet: (SMRF)
+
+----
+
+## Collect base game traits files and convert the data to something we can iterate over (WIP)
+The traits files we will process for this mod are in base Stellaris, under `\common\traits`:
+- 00_admiral_traits.txt
+- 00_general_traits.txt
+- 00_generic_leader_traits.txt
+- 00_governor_traits.txt
+- 00_scientist_traits.txt
+- 00_starting_ruler_traits.txt
+
+Open your favorite terminal. Make sure Python 3.12+, `pyyaml` are installed
+
+1. Convert a Stellaris Clausewitz *traits* file to "something resembling YAML"
+
+If you use this converter on anything but a traits file, expect to get useless garbage back.
+
+`python .\mre_code_tools\stellaris_yaml_converter.py --infile <STEAM_INSTALL_FOLDER>\steamapps\common\Stellaris\common\traits\00_governor_traits.txt -o "00_governor_traits_parsed.txt"`
+
+We'll do this for each traits file.
+
+### Further trim down and sort data into a simple format we can later iterate over to generate GUI code, effects code, and tooltips (WIP)
+
+2. Crunch the traits in this converted file: 
+- Trim down the trait data to just the values we care about
+- Sort traits into the three classes
+- Duplicate common traits if a trait can be applied to more than one type of leader class
+- Output as YAML for smaller file size
+
+`python .\mre_code_tools\stellaris_trait_cruncher.py --infile .\00_governor_traits_parsed.txt --outfile 00_useful_governor_traits.yaml`
+
+### Sort and merge files
+
+There isn't a script for this, there is a method in the pipeline script.
