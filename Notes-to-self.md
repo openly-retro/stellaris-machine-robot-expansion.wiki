@@ -77,3 +77,7 @@ We'll do this for each traits file.
 ### Sort and merge files
 
 There isn't a script for this, there is a method in the pipeline script.
+
+### Regex-fu
+
+Find trait modifier translation keys that are uppercase: `MOD_([A-Z_]*:\d\s)`
