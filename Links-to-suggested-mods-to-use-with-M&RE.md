@@ -1,0 +1,21 @@
+Machine Shipset - https://steamcommunity.com/workshop/filedetails/?id=2077186491
+
+Machine Shipset Add-on: Eliminate Error Logs - https://steamcommunity.com/sharedfiles/filedetails/?id=2628996629
+
+Sith's Machine World Expansion - (has ancient/abandoned machine world thingy) - https://steamcommunity.com/sharedfiles/filedetails/?id=1160205047
+
+Animated Synthetics Portraits Expanded: Reborn - https://steamcommunity.com/workshop/filedetails/?id=1492025820
+
+More Colours for Machines (Updated) - https://steamcommunity.com/sharedfiles/filedetails/?id=3078680953
+
+Cybrxkhan's Assortment of Namelists for Stellaris - https://steamcommunity.com/sharedfiles/filedetails/?id=682691478
+
+Extended Machines (by mute) - https://steamcommunity.com/sharedfiles/filedetails/?id=2801950004
+
+^^^ make a patch for this one so the traits from that mod can show up in this one
+
+Machine Ringworlds - https://steamcommunity.com/sharedfiles/filedetails/?id=1177012004
+
+Real Space - Machine Ringworlds patch - https://steamcommunity.com/sharedfiles/filedetails/?id=1222560906
+
+Nanite Machines & Distant Stars Overhaul - very interesting "bio harvester" idea copied from another mod - https://steamcommunity.com/workshop/filedetails/?id=1971940221
