@@ -2,6 +2,8 @@ Machine Shipset - https://steamcommunity.com/workshop/filedetails/?id=2077186491
 
 Machine Shipset Add-on: Eliminate Error Logs - https://steamcommunity.com/sharedfiles/filedetails/?id=2628996629
 
+Unified Robotic Species - https://steamcommunity.com/sharedfiles/filedetails/?id=3135898857
+
 Sith's Machine World Expansion - (has ancient/abandoned machine world thingy) - https://steamcommunity.com/sharedfiles/filedetails/?id=1160205047
 
 Animated Synthetics Portraits Expanded: Reborn - https://steamcommunity.com/workshop/filedetails/?id=1492025820
