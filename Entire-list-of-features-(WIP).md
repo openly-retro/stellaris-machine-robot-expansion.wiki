@@ -2,11 +2,9 @@
 
 - Build automated machine worlds with 3 different focuses. Pops aren't needed on these planets.
 
-- Machine Merchant civic creates trade routes between the player's empires and other empires and stockpiles the resources at the home planet, improving the economy and monthly energy gain
+- Custom UI for Core Intelligence Modification -- add/remove traits to the ruler
 
-- Leader-building GUI for creating leaders with traits chosen by players
-
-- Core intelligence modifying GUI -- Players can add/remove traits to the ruler
+- Custom UI for Leader Building -- create customized leaders, adding various traits
 
 # Random fun stuff
 
@@ -16,15 +14,16 @@
 
 ## "Self-Assembling Colony Ship"
 
-xvcv_mdlc_ap_self_assembling_colony_ship
+**Machine Intelligence Empire only**
 
-"This new, improved design allows our Colony Ships to prepare everything we need to establish a successful colony even before landing."
+_This new, improved design allows our Colony Ships to prepare everything we need to establish a successful colony even before landing._
 
-"Every newly founded Colony that is not Habitat will have the §Y$building_machine_capital$§! Capital Building from the beginning."
+- Extra pops when establishing colony: +1
+- Colony Development speed : +50%
+- Every newly founded Colony that is not Habitat will have the Administrative Array Capital Building from the beginning
+
 
 ## "The New Synthetic Age"
-
-xvcv_mdlc_ap_robotic_age
 
 "Our society has ascended as synthetic beings before reaching the stars. Therefore we must find our own path. No machines nor organics trying to become who we are now can help."
 
@@ -32,62 +31,221 @@ xvcv_mdlc_ap_robotic_age
 
 "Unlocks additional §BRobotic§! Traits for Species Modification."
 
-## "Source Code Reprogramming"
+## Source Code Reprogramming
 
-xvcv_mdlc_ap_base_code_recompositions
+**Machine Intelligence Empire only**
 
-"Circumstances around us are much different than that of the moment of our creation. We must adapt and follow a new purpose that befits us best, like the organics changing their genes to survive."
-"§HIssues Special Project:§! §Y$XVCV_MDLC_AP_BASE_CODE_RECOMPOSITIONS_PROJECT$§!\nThis Special Project will let you §Gadd§! or §Rremove§! one of these Unique Civics: £xvcv_mdlc_civic_machine_terminator_icon£ §R$civic_machine_terminator$§!, £xvcv_mdlc_civic_machine_assimilator_icon£ §Y$civic_machine_assimilator$§!, £xvcv_mdlc_civic_machine_servitor_icon£ §G$civic_machine_servitor$§!"
+_Circumstances around us are much different than that of the moment of our creation. We must adapt and follow a new purpose that befits us best, like the organics changing their genes to survive._
 
-## "War Protocol: Total War"
+Effects:
+- Civic slots + 1
+- Issue special project: Base Source Code Overhaul
+- This Special Project will let you add or remove one of these Unique Civics: Determined Exterminator, Driven Assimilator, Rogue Servitor
 
-xvcv_mdlc_ap_war_protocol
+## World-Machines
 
-"Initiating the Final Defense Directive... Executing the Total War Protocol..."
+**Machine Intelligence Empire only**
 
-"§HUnlocks War Goal:§! §Y$war_goal_xvcv_mdlc_wg_total_war$§!\nVictory with this War Goal can only be achieved by conquering all colonized systems of the opposition, ending the opposing empire."
+_Thus shall we make a world of the machine, and a machine of the world._
 
+Effects:
+- Unlock decision: **Remove redundant population.** Every unemployed pop on the planet will be killed, producing 100 alloys per pop.
+- Unlock decision: **Auto-Factory project.** Turns the planet into an Auto-Factory, which replaces Generator, Mining, and Agricultural districts with unique districts focused on Alloy Production without pops.
+- Unlock decision: **Auto-Processor project.**  Turns the planet into an Auto-Processor, which replaces Generator, Mining, and Agricultural districts with unique districts focused on Research tech without pops.
+- Unlock decision: **Auto-Server project**. Turns the planet into an Auto-Processor, which replaces Generator, Mining, and Agricultural districts with unique districts focused on Unity Creation without pops.
 
-## "Mind Seperation"
+## Mind Separation
 
-xvcv_mdlc_ap_mind_separation
+**Machine Intelligence Empire only**
 
-"We will build an empire filled with the true sapients, who are capable of think and act individually."
+_We will build an empire filled with the true sapients, who are capable of think and act individually._
 
-"§HIssues Special Project:§! §Y$XVCV_MDLC_AP_MIND_SEPARATION_PROJECT$§!\nThis Special Project will §Rremove§! the §B$auth_machine_intelligence$§! Government Authority and the $ethic_gestalt_consciousness$ Ethic from the empire, changing the Founder Species into a Robot Species."
+Issues a special project which will **remove the Machine Intelligence government authority** and the Gestalt Consciousness Ethic from the empire, changing the Founder species into a Robot species.
 
-## "Mind Integration"
+## War Protocol: B1-66ER
 
-xvcv_mdlc_ap_mind_integration
+**Determined Exterminator Only**
 
-"We will become one, make a world where there are no conflicts and divisions."
+_Initiating hostile network hacking.. Liberation protocol is standing by.._
 
-"§HIssues Special Project:§! §Y$XVCV_MDLC_AP_MIND_INTEGRATION_PROJECT$§!\nThis Special Project will §Gchange§! the Government Authority to the $auth_machine_intelligence$ with the $ethic_gestalt_consciousness$ Ethic, changing the Founder Species into a Machine Species."
+Effects:
+- Unlocks edict: Liberation Protocol Target Decision
+- This edict will let you trigger a Machine Uprising in a specific empire.
+- +30 opinion with Machine Intelligence empires
+
+## Bio-Genetics Mastery
+
+**Driven Assimilator only**
+
+_We can now edit genetic source codes to an extensive level. Furthermore, we can apply our lessons here to ourselves, too._
+
+Effects:
+
+- Gene modification points: +2
+- Machine modification points: +2
+- Modify species special project cost: -15%
+- Research option gained: Genetic Resequencing, Biological Unique Case Analysis
+
+## Voluntary Work
+
+_Our duty is to let our organic masters find their true pleasures, not from indolence and decadence but from labor and fulfillment._
+
+Effects:
+- Will unlock new buildings and jobs for Bio-Trophy pops
+
+xvcv_mdlc_ap_mechanical_worlds
+
+## War Protocol: Total War
+
+**Common Ascension Perk**
+
+_Initiating the Final Defense Directive... Executing the Total War Protocol B1-66ER_
+
+- Unlocks War Goal: Total war
+- Victory with this War Goal can only be achieved by conquering all colonized systems of the opposition, ending the opposing empires.
 
 
 ## "Bio-Mechanical Hybrid"
 
-"We will breed a mixture of biological and mechanical kinds. This species with limitless potential will be the symbol showing pinnacle of our biology and engineering."
-"§HIssues Special Project:§! §Y$XVCV_MDLC_AP_BIO_ROBOT_PROJECT$§!\nThis Special Project will create a Species capable of having some Biological and Mechanical traits together, while being Cloned and Assembled at the same time."
+**Common Ascension Perk**
 
-"\n§HUnlocks Building:§! §Y$xvcv_mdlc_building_bio_robot_clone_plants$§!\nThis Building provides Jobs to add more §YCloning Progress§! for Bio-Mechanical Pops."
+_We will breed a mixture of biological and mechanical kinds. This species with limitless potential will be the symbol showing pinnacle of our biology and engineering._
 
-"\n§HUnlocks Policy:§! §Y$policy_xvcv_mdlc_bio_robot_pop_upkeep_control_gestalt$§!\nThis Policy controls £energy£ £food£ Upkeep of Bio-Mechanical Pops."
+- Issues Special Project: Mechanical Hybrid Creation
+- This Special Project will create a Species capable of having some Biological and Mechanical traits together, while being Cloned and Assembled at the same time.
+- Unlocks building: Bio-Mechanical Clone Plants. This building provides jobs to add cloning progress of hybrid species.
+- Unlocks policy: Bio-mechanical hybrid upkeep Control. This policy controls the pop upkeep of hybrid species, deciding whether pops should have energy upkeep, food upkeep, or some combination of both.
+- Numerous Bio-Mechanical traits are available to this species
 
+## Interdimensional Exploration
 
-xvcv_mdlc_ap_mechanical_worlds
+**Common Ascension Perk**
 
-xvcv_mdlc_ap_world_machines
+_With properly transformed energy, we can make contact with an alternate dimension -- the Abyss, the world where it is filled with pure energy._
 
-xvcv_mdlc_ap_uprising_protocol
+Effects:
 
-xvcv_mdlc_ap_genetics_mastery
+- Issues special project: Alternate Dimension Entering. This special project will make the empire establish contact with the Abyss.
+- Unlocks building: Dimensional Gateway. This building is required to enter the Abyss.
 
-xvcv_mdlc_ap_organic_work
+## Mind Integration
 
-xvcv_mdlc_ap_abyss
+**Synethetic Ascended Empire Only**
 
-xvcv_mdlc_ap_virtual_worlds
+_We will become one, make a world where there are no conflicts and divisions._
+
+- Issues special project: **Identity Melding**. This Special Project will change the Government Authority to the Machine Intelligence type, with the Gestalt Consciousness Ethic, changing the Founder Species into a Machine Species.
+
+## Mechanical Worlds
+
+**Synethetic Ascended Empire Only**
+
+_We shall shape our worlds into a mirror image of ourselves, replacing the frailty of biology with the immutable perfection of metal._
+
+Effects:
+
+- Unlocks terraforming option: **Mechanical World**
+
+A Mechanical World is a special planet class that is not limited by Planetary Features in how many Generator, Mining, and Agriculture districts it can support. Pops living on Mechanical Worlds have their housing usage reduced by 10%.
+
+## Robotic Age
+
+**Synthetic Ascension Origin-only**
+
+_The age of organics and machines has come and gone. The future of the galaxy belongs to the robots. This is the dawn of a robotic age._
+
+Effects:
+
+- Robot output: +10%
+- Pop assembly speed: +10%
+- Modify species special project cost: -33%
+
+# Origins
+
+## Synthetic Ascended
+
+_Members of this society have ascended as synthetic beings even before they knew how to travel amongst stars._
+
+Effects:
+
+- Start with a Robotic founder species having **Mechanical** trait.
+- Monthly Energy: +10
+- Monthly Food: -10
+
+Requirements:
+
+- Must not have Gestalt Consciousness ethic
+
+## Mechanical Heritage
+
+_After they ascended as synthetic beings, our ancestors had shaped this world into a mirror image of themselves, something more ... mechanical._
+
+Effects:
+
+- Start with a Robotic founder species having a **Mechanical** trait.
+- Start with a Mechanical World as your homeworld.
+- Monthly Energy: +10
+- Monthly Food: -10
+
+Requirements:
+
+- Must not have Gestalt Consciousness ethic
+
+# Planets and Districts
+
+## World-Machines
+
+All World-Machines, except the non-specialized **Auto-Machine World Project** will overheat, preventing further construction, unless a **Cooling System** district is built to counteract the **Thermal Throttling** effect. The specialized districts of each type **do not require pops** to provide their bonuses.
+
+The planet can be automated using a planetary decision costing 20,000 minerals, 200 influence, and takes 3600 days to complete.
+
+### Auto-Machine World Project
+
+- Auto-storage: Improved housing district, provides amenities.
+- Auto-Generator Machine: Produces energy
+- Auto-Mining Machine: Produces minerals
+- Auto-Farming Machine: Produces food
+
+### Auto-Factory World Project
+
+Districts:
+
+- Forge: Produces alloys
+- Fabricator: Produces Consumer Goods
+- Synthesizer: Produces motes, gas, and crystals
+
+### Auto-Processor World Project
+
+- Circuit Unit Pi: Produces physics research
+- Circuit Unit Sigma: Produces society research
+- Circuit Unit Epsilon: Produces engineering research
+
+### Auto-Server World Project
+
+- Drive: Produces unity.
+- Router: Increases administrative capacity by +90 (which helps counteract empire sprawl size)
+- Firewall: Empire-wide deviancy -5 per district
+
+## Mechanical Worlds
+
+**Robotic species or Synthetic Ascended origin only**
+
+The Mechanical World is a terraforming option, not a decision like the auto-machine world project. Once terraformed, the Mechanical world provides new districts, and job slots.
+
+- City District: Provides housing, clerk jobs, improves ruler pop resource output by 1%, improves specialist pop resource output by 1%
+- Generator District: provides housing, technician jobs. Improves energy credits from technicians by 1%
+- Mining District: Provides housing, mining jobs. Improves minerals from miners by 1%
+- Agriculture district: Provides housing, farming jobs. Improves food from farmers by 1%
+
+# The Abyss
+
+The "Interdimensional Exploration" Ascenscion Perk issues a special project, **Alternate Dimension Entering**.
+
+New technologies may become available:
+
+- Spiritual Energy drive: Unlocks jump drive travel and new ship reactor
+- Spiritual Energy shields: New shield type
+- Spiritual Energy interfaces: new ship component
 
 # Traits
 
@@ -149,7 +307,12 @@ New Civics
 
 - Fleet Tactics AI: +10% fire rate, +10 fleet command limit, +33% commander xp rate
 
-# Technology
+# Merchant Machine
 
-WIP
+After selecting this civic, a new edict will become available: **Trade Route Control**. This will start trade routes with other (random) empires. For each trade route, a ship automatically creates a route and brings back a resource, stockpiling it on the homeworld.
+
+New technologies:
+
+- Negotiation Algorithm: Improves trade route yields, +1 trade route
+- Mutual Cooperation: Envoys +1, Trade route +1, Diplomatic weight from economy: +5%
 
