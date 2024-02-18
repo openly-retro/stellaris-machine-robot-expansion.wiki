@@ -1,14 +1,24 @@
 # Unique gameplay features
 
-- Build automated machine worlds with 3 different focuses. Pops aren't needed on these planets.
+- Build automated machine worlds with 4 different focuses -- pops are no longer needed on these planets.
 
 - Custom UI for Core Intelligence Modification -- add/remove traits to the ruler
 
 - Custom UI for Leader Building -- create customized leaders, adding various traits
 
-# Random fun stuff
+- A variety of ascension perks for Machine Intelligences and Robot empires.
 
-- 13 new empire flags
+- Special routes to contacting the Abyss as a machine
+
+- Trade ships visit other empires and stockpile wealth
+
+- Create a new bio-mechanical hybrid
+
+- Start a Machine Uprising in a rival empire as a Determined Exterminator
+
+- Robot species can terraform Mechanical Worlds with various resource bonuses
+
+- And more ...
 
 # Ascension perks
 
@@ -316,3 +326,6 @@ New technologies:
 - Negotiation Algorithm: Improves trade route yields, +1 trade route
 - Mutual Cooperation: Envoys +1, Trade route +1, Diplomatic weight from economy: +5%
 
+# Other bonus content
+
+- 13 new empire flags
