@@ -8,6 +8,10 @@
 
 - Core intelligence modifying GUI -- Players can add/remove traits to the ruler
 
+# Random fun stuff
+
+- 13 new empire flags
+
 # Ascension perks
 
 ## "Self-Assembling Colony Ship"
