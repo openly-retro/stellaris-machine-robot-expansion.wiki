@@ -1,5 +1,3 @@
-
-
 # Unique gameplay features
 
 - Build automated machine worlds with 4 different focuses -- pops are no longer needed on these planets.
@@ -24,7 +22,7 @@
 
 # Ascension perks
 
-## "Self-Assembling Colony Ship"
+## Self-Assembling Colony Ship
 
 **Machine Intelligence Empire only**
 
@@ -34,14 +32,6 @@ _This new, improved design allows our Colony Ships to prepare everything we need
 - Colony Development speed : +50%
 - Every newly founded Colony that is not Habitat will have the Administrative Array Capital Building from the beginning
 
-
-## "The New Synthetic Age"
-
-"Our society has ascended as synthetic beings before reaching the stars. Therefore we must find our own path. No machines nor organics trying to become who we are now can help."
-
-"Any Building providing §Y$job_roboticist$§! Pop Job will increase §Y$MOD_PLANET_POP_ASSEMBLY_ADD$§! instead."
-
-"Unlocks additional §BRobotic§! Traits for Species Modification."
 
 ## Source Code Reprogramming
 
@@ -115,7 +105,6 @@ _Initiating the Final Defense Directive... Executing the Total War Protocol B1-6
 
 - Unlocks War Goal: Total war
 - Victory with this War Goal can only be achieved by conquering all colonized systems of the opposition, ending the opposing empires.
-
 
 ## "Bio-Mechanical Hybrid"
 
