@@ -1,4 +1,12 @@
-A list of features this mod provides:
+# Unique gameplay features
+
+- Build automated machine worlds with 3 different focuses. Pops aren't needed on these planets.
+
+- Machine Merchant civic creates trade routes between the player's empires and other empires and stockpiles the resources at the home planet, improving the economy and monthly energy gain
+
+- Leader-building GUI for creating leaders with traits chosen by players
+
+- Core intelligence modifying GUI -- Players can add/remove traits to the ruler
 
 # Ascension perks
 
@@ -76,4 +84,68 @@ xvcv_mdlc_ap_organic_work
 xvcv_mdlc_ap_abyss
 
 xvcv_mdlc_ap_virtual_worlds
+
+# Traits
+
+_Thanks ArchmageMC for writing these out._
+
+- Mineral body: Replace species energy upkeep for mineral upkeep. -5% pop upkeep and pop amenities usage, -10% pop assembly speed
+
+- Organic Skin: Replace species energy upkeep for food upkeep.  +10% pop upkeep. Organic empire +30 opinion if on founder species.
+
+- Memory Backup: Leaders from this species except ruler and nodes will revive if destroyed.
+
+- Memory Share: Leaders from this species except rulers and nodes will gain a level if another leader of this species levels up. <Very bugged.>
+
+- Mil- Spec: Army damage +20%, Pop upkeep -5%
+
+- Enhanced Cooling: Alloys from jobs +10%, pop upkeep -5%
+
+- Self Replicating Nanobot: Each pop with this trait adds 0.02 monthy assembly. (Robot version of budding)
+
+- Sensitive Circuits: -100% habitability, essentially removing robot ability to inhabit every planet.
+
+- Cheap Joints: -5% job resources, +5% job upkeep
+
+- Cheap Processors: -10% research from jobs
+
+# Civics
+
+_Thanks ArchmageMC for writing these out_
+
+New Civics
+
+- Central Processing Core: Processing Node gets trait 5% research speed and -5% researcher upkeep per level.
+
+- Efficient Core: -20% empire size.
+
+- Goods Distributor: Your ME now uses Consumer goods using a sliding scale of how much to give out., getting up to 1 unity per pop at the cost of 1 consumer good per pop at max settings. Can build a new building that produces consumer goods at great efficiency. Can turn Consumer Goods output to unity. Can't be added or removed after game start.
+
+- Malware: +2 Codebreaking. Gives your Regulatory node 2% increased infiltration speed and 2 max infiltration per level. Gives Malware reusable espionage contact that is good at all espionage options. Gives Network Infiltration that gives a random espionage, intel, or research reward. <need to fix, wrong name for the hive leader node, used to be general node..>
+
+- Machine Learning Algorithms: Gives your empire -25% reduced job output and an additional -25% researcher output and a situation named Machine Learning, which will improve as you do various empire actions such as assign leaders, win battles, colonize planets, research tech, do infiltration, ext.... which will gradually increase the bonuses of this civic until its at +25% for both categories. Can't be added or removed after game start.
+
+- Merchant Machine: Allows you to make pseudo Commercial pacts with other empires including fellow hive minds. This 'trade value' can be turned into almost all normal resources at different rates.
+
+- Microbot Architecture: Full Building and district refund, planetary build speed +20%, building and district cost -10%
+
+- Mysterious Find: Start with a relic that can be activated to give a random viable technology at 50% researched and +5% research speed.  Can't be added or removed after game start.
+
+- Signal Relay: Allows you to construct a building that adds 5% job output to the planet and -20% deviancy. Regulatory node has a trait that increases global job production by 2% per level.
+
+- Friendship Protocol: +2 envoys, +5% diplomatic weight, 2% additional diplo weight per leader level.
+
+- Corpse Processing: Have various decisions to deal with purged pops. From turning them into pops or turning them to resources.
+
+- Maintenance Depot: Adds Maintenance Spire building, which gives 12 housing and +1 housing per Maintenance Drone. Adds Maintenance Depot Building which gives +4 maintenance drones and +19 amenities
+
+- Planet Cracker: -100% minerals from miner jobs. +20000 max minerals, +20 monthy minerals, can make Orbital Crackers over many celestial bodies to harvest minerals which will eventually deplete those celestial bodies for +10 minerals per month per cracker.
+
+- Expanding Machine:  Starbase influence cost -10%, claim influence cost -10%, monthly influence +0.5
+
+- Fleet Tactics AI: +10% fire rate, +10 fleet command limit, +33% commander xp rate
+
+# Technology
+
+WIP
 
