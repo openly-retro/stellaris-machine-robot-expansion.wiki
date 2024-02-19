@@ -3,7 +3,7 @@ This guide shows how to use git, this repository, and Stellaris to get changes f
 If you are brand new to git, I strongly recommend reading and following the steps here, in the [Hello world exercise](https://docs.github.com/en/get-started/quickstart/hello-world). You might be used to the "Hello world" scenario and sort of roll your eyes a bit, but this is a really basic exercise that teaches the fundamentals of git. Namely, how to pull a branch, make a branch, commit some code, and push your changes. If you want to collaborate with others on mod development in the future, go and do it and power up and then come back ASAP to get started :)
 
 1. Subscribe to the Machines & Robot Expansion on Steam. Let Steam download the mod
-2. Find where the mod is installed. It will most likely be under `\SteamLibrary\steamapps\workshop\content\281990\2441507863`. You can be sure by checking the description.mod file with a text editor.
+2. Find where the mod is installed. It will most likely be under `\SteamLibrary\steamapps\workshop\content\281990\3163759042`. You can be sure by checking the description.mod file with a text editor.
 3. Open your terminal app (Windows Powershell, etc) and change directory to get to the mod folder.
 4. Once you are in the mod folder, type `git status`
 5. If it says `Fatal: Not a git repository` then that's fine.
