@@ -6,6 +6,12 @@ Unified Robotic Species - https://steamcommunity.com/sharedfiles/filedetails/?id
 
 Lord of Rigel: Synth Shipset (it's awesome) - https://steamcommunity.com/sharedfiles/filedetails/?id=3012826498
 
+^ for synth empires RP, these are slick
+
+Masters of Orion: Meklar Shipset - https://steamcommunity.com/sharedfiles/filedetails/?id=2872018639
+
+^ for Mechanicals.. in the future :)
+
 Sith's Machine World Expansion - (has ancient/abandoned machine world thingy) - https://steamcommunity.com/sharedfiles/filedetails/?id=1160205047
 
 Animated Synthetics Portraits Expanded: Reborn - https://steamcommunity.com/workshop/filedetails/?id=1492025820
