@@ -1,5 +1,7 @@
 # Thematic
 
+Real Machine Worlds - https://steamcommunity.com/sharedfiles/filedetails/?id=1144654097 (updated to 3.10!!!)
+
 Machine Shipset - https://steamcommunity.com/workshop/filedetails/?id=2077186491
 
 Machine Shipset Add-on: Eliminate Error Logs - https://steamcommunity.com/sharedfiles/filedetails/?id=2628996629
