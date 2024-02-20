@@ -4,7 +4,7 @@ Machine Shipset Add-on: Eliminate Error Logs - https://steamcommunity.com/shared
 
 Unified Robotic Species - https://steamcommunity.com/sharedfiles/filedetails/?id=3135898857
 
-Synth Shipset (it's awesome) - https://steamcommunity.com/sharedfiles/filedetails/?id=3012826498
+Lord of Rigel: Synth Shipset (it's awesome) - https://steamcommunity.com/sharedfiles/filedetails/?id=3012826498
 
 Sith's Machine World Expansion - (has ancient/abandoned machine world thingy) - https://steamcommunity.com/sharedfiles/filedetails/?id=1160205047
 
