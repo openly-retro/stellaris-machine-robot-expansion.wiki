@@ -163,7 +163,7 @@ Effects:
 
 # Origins
 
-## Synthetic Ascended
+## Synthetic Ascended (Requires Utopia DLC)
 
 _Members of this society have ascended as synthetic beings even before they knew how to travel amongst stars._
 
@@ -177,7 +177,7 @@ Requirements:
 
 - Must not have Gestalt Consciousness ethic
 
-## Mechanical Heritage
+## Mechanical Heritage (Requires Utopia DLC)
 
 _After they ascended as synthetic beings, our ancestors had shaped this world into a mirror image of themselves, something more ... mechanical._
 
