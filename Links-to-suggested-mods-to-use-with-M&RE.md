@@ -41,3 +41,5 @@ Organic Mechanical Shipset - https://steamcommunity.com/sharedfiles/filedetails/
 # Other
 
 Simpler ship map GUI - https://steamcommunity.com/sharedfiles/filedetails/?id=2633444661
+
+No exhaust trails - https://steamcommunity.com/sharedfiles/filedetails/?id=886734961
