@@ -1,3 +1,5 @@
+# Thematic
+
 Machine Shipset - https://steamcommunity.com/workshop/filedetails/?id=2077186491
 
 Machine Shipset Add-on: Eliminate Error Logs - https://steamcommunity.com/sharedfiles/filedetails/?id=2628996629
@@ -29,3 +31,7 @@ Machine Ringworlds - https://steamcommunity.com/sharedfiles/filedetails/?id=1177
 Real Space - Machine Ringworlds patch - https://steamcommunity.com/sharedfiles/filedetails/?id=1222560906
 
 Nanite Machines & Distant Stars Overhaul - very interesting "bio harvester" idea copied from another mod - https://steamcommunity.com/workshop/filedetails/?id=1971940221
+
+# Other
+
+Simpler ship map GUI - https://steamcommunity.com/sharedfiles/filedetails/?id=2633444661
