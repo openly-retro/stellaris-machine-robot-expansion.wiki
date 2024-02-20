@@ -16,9 +16,6 @@ will have to go.
     subclass_governor_visionary -> subclass_official_diplomacy_councilor
     subclass_governor_? -> subclass_official_delegate
 
-# Code idiosyncracies
-
-log = "Clicked Leader Assembly button. Want to deduct [This.xvcv_mdlc_leader_making_trait_costs_count_alloys] alloys." <-- correct. Using $ is not 
     3.10 veteran classes:
     subclass_commander_general      subclass_scientist_explorer
     subclass_commander_councilor    subclass_scientist_councilor
@@ -84,3 +81,8 @@ There isn't a script for this, there is a method in the pipeline script.
 ### Regex-fu
 
 Find trait modifier translation keys that are uppercase: `MOD_([A-Z_]*:\d\s)`
+
+
+# Code idiosyncracies
+
+log = "Clicked Leader Assembly button. Want to deduct [This.xvcv_mdlc_leader_making_trait_costs_count_alloys] alloys." <-- correct. Using $ is not 
