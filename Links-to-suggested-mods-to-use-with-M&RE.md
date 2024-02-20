@@ -32,6 +32,10 @@ Real Space - Machine Ringworlds patch - https://steamcommunity.com/sharedfiles/f
 
 Nanite Machines & Distant Stars Overhaul - very interesting "bio harvester" idea copied from another mod - https://steamcommunity.com/workshop/filedetails/?id=1971940221
 
+Organic Mechanical Shipset - https://steamcommunity.com/sharedfiles/filedetails/?id=3065850805
+
+^ could work for bio-mechanical empire
+
 # Other
 
 Simpler ship map GUI - https://steamcommunity.com/sharedfiles/filedetails/?id=2633444661
