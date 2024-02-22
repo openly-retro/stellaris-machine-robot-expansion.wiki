@@ -66,3 +66,33 @@ New ruler-only traits: (called "positronic modules"). GESTALT ONLY
         "The machine intelligence directs extra power to all research units"
     - Triple-redundant leader microkernels: Leaders dont get negative traits (-5 negative trait), 50% leader upkeep, +10 energy upkeep per leader
         "The machine intelligence expends resources maintaining self-healing microkernel processes for all leaders. This greatly reduces errors normally caused by monolithic leader kernels."
+
+# other..
+
+Large Language Model pop trait:
+
+_Large Language Models can only produce believable results, not accurate ones._
+
+- Can't be a leader
+- No housing upkeep
+- significant energy upkeep
+- significant bonus to unity, amenities, & trade production
+- useless in all other jobs
+
+Negative trait: Restricted Userland Jail
+
+- much like nerve stapled, cant do specialist/leader
+- reduced upkeep
+
+_This machine has access restrictions in place to prevent advanced algorithms from corrupting its lower-level functions. However, this advanced security makes the machine suitable only for simple work._
+
+Network boot
+
+- reduced production cost
+- increased upkeep (bc it's always connected)
+- housing slightly reduced (less hardware needed for loading OS data)
+
+Distributed operating system
+
+- add leader bonus xp
+- add leader upkeep
