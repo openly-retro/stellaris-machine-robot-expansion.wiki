@@ -33,4 +33,10 @@ A milestone branch can have several sub-branches. The strategy is tackle issues 
 
 [3.0a_alpha](https://github.com/openly-retro/stellaris-machine-robot-expansion/tree/3.0a_alpha): Make branches from here, and tackle issues related to that milestone.
 
-[tiny_expac_update_3.10](https://github.com/openly-retro/stellaris-machine-robot-expansion/tree/tiny_expac_update_3.10): A copy of the mod here, which was an attempt by someone to take out the leader stuff and let folks play with the machine server worlds and all other features. The reason it is a branch in this repository was to be able to compare the changes that mod author made against the original mod. This mod author avoided needing to update the leader-making feature by simply removing the edict. But we are doing things differently here. [Machine & Robot Tiny Expansion Update 3.10.*](https://steamcommunity.com/sharedfiles/filedetails/?id=3127082025)
+## Tags
+
+Tags are applied each time the mod is uploaded to Steam.
+
+The upload process consists of me (@openly-retro) copying over the necessary files to another folder, which is being tracked by my game launcher, and upload it.
+
+For each upload to Steam, I'll make a tag in this repo.
