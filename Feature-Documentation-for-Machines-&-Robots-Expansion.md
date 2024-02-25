@@ -40,7 +40,7 @@ _This new, improved design allows our Colony Ships to prepare everything we need
 _Circumstances around us are much different than that of the moment of our creation. We must adapt and follow a new purpose that befits us best, like the organics changing their genes to survive._
 
 Effects:
-- Civic slots + 1
+
 - Issue special project: Base Source Code Overhaul
 - This Special Project will let you add or remove one of these Unique Civics: Determined Exterminator, Driven Assimilator, Rogue Servitor
 
