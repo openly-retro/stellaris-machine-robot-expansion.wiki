@@ -38,6 +38,37 @@
 
 * adding silfae's Animated Synthetics Portraits as a (sub)mod? https://steamcommunity.com/workshop/filedetails/discussion/2441507863/3077621924524083371/?ctp=6#c5226999188065565589
 
+* maybe an ability to split off sectors into their own empires for machines - maybe needing you to build a special building or something in that sector to serve as the core for the new machine intelligence https://steamcommunity.com/workshop/filedetails/discussion/2441507863/3077621924524083371/?ctp=7#c3391786047388074758
+
+* The biological tradition allows organics to adopt organic leviathan traits. It would be cool for the synthetic tradition to allow you to have machine leviathan traits. (infinity mchine, automted dreadnaught) https://steamcommunity.com/workshop/filedetails/discussion/2441507863/3077621924524083371/?ctp=8#c3601220354889139737
+
+* Can we get a Mecha Ether Drake? https://steamcommunity.com/workshop/filedetails/discussion/2441507863/3077621924524083371/?ctp=8#c3720565944179186705
+
+* A patch/internal patch for Giga's Frame World for rogue servitor bio-trophy jobs to be districts. (rylasasin) https://steamcommunity.com/workshop/filedetails/discussion/2441507863/3077621924524083371/?ctp=9#c3717188878664763088
+
+* And while we're at it, have machine world give a production bonus for frameworld (since frameworld can't take advantage of that perk in any way since it replaces colonies with planetary outposts that cannot be populated.) or perhaps some other sort of idea specifically for frameworlders? 
+
+* Corpse Processor should allow every event Reanimators allows, at least until paradox gives robots their own reanimator civic. (archmage mc) https://steamcommunity.com/workshop/filedetails/discussion/2441507863/3077621924524083371/?ctp=9#c3723945543091571077
+
+* Would it be possible to allow template selection in the Leader Assembly? Thank you! https://steamcommunity.com/workshop/filedetails/discussion/2441507863/3077621924524083371/?ctp=10#c5796736234851542525
+
+* You can't tweak the perks of the council nodes except your ruler. This should probably be a new edict, although I'm not sure how you'd set that up. (archmagemc)
+
+* Leader Drone assembly is a bit wonky as increasing the leader level does nothing but give you access to veteran traits. If you assemble a level 10 leader, you will only get about 8 points to spend. Same if you had assembled a level 4 leader. Leader level should add some leader drone assembly points. (archmagemc)
+
+Rylasasin--
+> So here's my two propositions for a possible frameworld patch.
+
+> World Machines:
+> Enables Automation Project decision. Once completed, all districts produce a portion of their resource. Industrial districts produce alloys, leisure districts produce amenities, generator districts produce energy, etc. The upgraded versions of these distrcits produce more.
+
+> It would also heavily increase resources from Planetary Outposts, especially from machine worlds or planetary computers.
+
+> Voluntary Work:
+> Enables Voluntary Work Project decision. Once completed, bio trophies will produce a small amount of resources in addition to their normal output. (I would suggest doing what birch world does with its insulas and having bio trophy districts give 2-4 districts that can be spent on special bio trophy districts, but that would be too complicated I think.) 
+https://steamcommunity.com/workshop/filedetails/discussion/2441507863/3077621924524083371/?ctp=13#c3873717982253835413
+
+
 
 
 
