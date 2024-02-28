@@ -23,27 +23,6 @@ spiritualist empires can do spy missions on machine empires, "stage syth disaste
     - First contact focus : 50% faster first contact/80%
     - Cosmic microwave radiation scan: sensor range +1/+3
 
-# Traits
-
-## Citizen Megaframes (2x, 5x, 10x)
-
-A series of traits that make 1 pop the equivalent of 5 in terms of output, upkeep, housing, and empire size
-
-Eventually a 10x pop
-
-The first reason is for roleplaying -- why not be able to make enormous machines that do the work of 10 robots. that's the capitalist's dream isn't it --
-
-second reason is to reduce the number of pops a player needs to have towards endgame
-
-if a player can have the same endgame output with 1/10th the pops, that will help reduce endgame lag, but still have the same empire size effect
-
-consider adding a series of research techs for these.. the empire is researching larger and larger worker-frames for work
-
-maybe throw in a special construction project on an asteroid/random place for immersion/ RP flavor
-
-1-year special project, a "trial run" of the new size worker frames.. engineering project
-
-10x size megaframes require the "megastructures" AP or at least Fusion Reactor tech
 
 ## Ruler positronic modules
 
