@@ -1,12 +1,18 @@
-# Thematic
+# Planets/Worlds
 
 Real Machine Worlds - https://steamcommunity.com/sharedfiles/filedetails/?id=1144654097 (updated to 3.10!!!)
+
+Sith's Machine World Expansion - (has ancient/abandoned machine world thingy) - https://steamcommunity.com/sharedfiles/filedetails/?id=1160205047
+
+Machine Ringworlds - https://steamcommunity.com/sharedfiles/filedetails/?id=1177012004
+
+Real Space - Machine Ringworlds patch - https://steamcommunity.com/sharedfiles/filedetails/?id=1222560906
+
+# Ships
 
 Machine Shipset - https://steamcommunity.com/workshop/filedetails/?id=2077186491
 
 Machine Shipset Add-on: Eliminate Error Logs - https://steamcommunity.com/sharedfiles/filedetails/?id=2628996629
-
-Unified Robotic Species - https://steamcommunity.com/sharedfiles/filedetails/?id=3135898857
 
 Lord of Rigel: Synth Shipset (it's awesome) - https://steamcommunity.com/sharedfiles/filedetails/?id=3012826498
 
@@ -16,7 +22,9 @@ Masters of Orion: Meklar Shipset - https://steamcommunity.com/sharedfiles/filede
 
 ^ for Mechanicals.. in the future :)
 
-Sith's Machine World Expansion - (has ancient/abandoned machine world thingy) - https://steamcommunity.com/sharedfiles/filedetails/?id=1160205047
+# Pops/portraits
+
+Unified Robotic Species - https://steamcommunity.com/sharedfiles/filedetails/?id=3135898857
 
 Animated Synthetics Portraits Expanded: Reborn - https://steamcommunity.com/workshop/filedetails/?id=1492025820
 
@@ -27,10 +35,6 @@ Cybrxkhan's Assortment of Namelists for Stellaris - https://steamcommunity.com/s
 Extended Machines (by mute) - https://steamcommunity.com/sharedfiles/filedetails/?id=2801950004
 
 ^^^ make a patch for this one so the traits from that mod can show up in this one
-
-Machine Ringworlds - https://steamcommunity.com/sharedfiles/filedetails/?id=1177012004
-
-Real Space - Machine Ringworlds patch - https://steamcommunity.com/sharedfiles/filedetails/?id=1222560906
 
 Nanite Machines & Distant Stars Overhaul - very interesting "bio harvester" idea copied from another mod - https://steamcommunity.com/workshop/filedetails/?id=1971940221
 
