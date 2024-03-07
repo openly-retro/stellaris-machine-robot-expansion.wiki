@@ -196,7 +196,7 @@ Requirements:
 
 ## World-Machines
 
-All World-Machines, except the non-specialized **Auto-Machine World Project** will overheat, preventing further construction, unless a **Cooling System** district is built to counteract the **Thermal Throttling** effect. The specialized districts of each type **do not require pops** to provide their bonuses.
+All World-Machines, except the non-specialized **Auto-Machine World Project** will overheat, reducing resource output on the planet, unless a **Cooling System** district is built to counteract the **Thermal Throttling** effect. The specialized districts of each type **do not require pops** to provide their bonuses.
 
 The planet can be automated using a planetary decision costing 20,000 minerals, 200 influence, and takes 3600 days to complete.
 
