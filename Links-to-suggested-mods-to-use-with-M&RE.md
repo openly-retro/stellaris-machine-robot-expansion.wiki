@@ -42,6 +42,10 @@ Organic Mechanical Shipset - https://steamcommunity.com/sharedfiles/filedetails/
 
 ^ could work for bio-mechanical empire
 
+# Name Lists
+
+GSP's Machine Namelists - https://steamcommunity.com/sharedfiles/filedetails/?id=1848624670
+
 # Other
 
 Simpler ship map GUI - https://steamcommunity.com/sharedfiles/filedetails/?id=2633444661
