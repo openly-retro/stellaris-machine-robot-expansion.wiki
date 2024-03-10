@@ -51,3 +51,5 @@ GSP's Machine Namelists - https://steamcommunity.com/sharedfiles/filedetails/?id
 Simpler ship map GUI - https://steamcommunity.com/sharedfiles/filedetails/?id=2633444661
 
 No exhaust trails - https://steamcommunity.com/sharedfiles/filedetails/?id=886734961
+
+Robot Rights & Assimilation Overhaul [latest] - https://steamcommunity.com/sharedfiles/filedetails/?id=3023485797
