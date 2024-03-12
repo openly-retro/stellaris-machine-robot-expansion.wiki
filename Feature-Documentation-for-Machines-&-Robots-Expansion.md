@@ -227,6 +227,11 @@ Districts:
 - Router: Increases administrative capacity by +90 (which helps counteract empire sprawl size)
 - Firewall: Empire-wide deviancy -5 per district
 
+### World-Machine colony automations
+
+Each world-machine type has several colony designations available, set up generally to help players focus on stacking a particular resource. There are also "standard" automation settings for each world-machine, which will build districts fairly evenly.
+
+
 ## Mechanical Worlds
 
 **Robotic species or Synthetic Ascended origin only**
