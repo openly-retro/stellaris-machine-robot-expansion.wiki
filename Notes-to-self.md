@@ -86,3 +86,7 @@ Find trait modifier translation keys that are uppercase: `MOD_([A-Z_]*:\d\s)`
 # Code idiosyncracies
 
 log = "Clicked Leader Assembly button. Want to deduct [This.xvcv_mdlc_leader_making_trait_costs_count_alloys] alloys." <-- correct. Using $ is not 
+
+# Gestalt node portraits
+
+located in G:\SteamLibrary\steamapps\common\Stellaris\gfx\models\portraits\paragon 
