@@ -89,4 +89,4 @@ log = "Clicked Leader Assembly button. Want to deduct [This.xvcv_mdlc_leader_mak
 
 # Gestalt node portraits
 
-located in G:\SteamLibrary\steamapps\common\Stellaris\gfx\models\portraits\paragon 
+located in \Stellaris\gfx\models\portraits\paragon 
