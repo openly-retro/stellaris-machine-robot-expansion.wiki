@@ -23,12 +23,16 @@ Continuation by oxr / Openly Retro
 ## Leader Assembly
 Assemble machine leaders using a unique GUI interface. (Paragons DLC required)
 
-No longer limited to selecting drones that meet eligibility requirements, our Machine empire fashions specialized leaders, taking advantage of the modular nature of technology.
+Once the required research is completed, a new edict becomes available that triggers the GUI. Adding and removing traits costs resources, and for balance, a trait "point" system is used, much like species modification points.
+
+_No longer limited to selecting drones that meet eligibility requirements, our Machine empire fashions specialized leaders, taking advantage of the modular nature of technology._
 
 ## Ruler Modification
 Add or remove traits as desired with a GUI interface. (Paragons DLC required)
 
-When our empire's leader becomes outdated, it will be necessary to retrofit bigger and better modules to govern and conquer.
+Much like the leader builder, this GUI focuses on editing the empire's ruler. It also uses a traits points system.
+
+_When our empire's leader becomes outdated, it will be necessary to retrofit bigger and better modules to govern and conquer._
 
 ## Transform worlds into fully automated "Auto-Machine worlds"
 We shall make machines of the world..
@@ -36,10 +40,10 @@ We shall make machines of the world..
 Machine Empires can transform their worlds into one of 3 specializations.
 
 ## Ascend to a new bio-mechanical hybrid species
-We will breed a mixture of biological and mechanical kinds. This species with limitless potential will be the symbol showing pinnacle of our biology and engineering.
+_We will breed a mixture of biological and mechanical kinds. This species with limitless potential will be the symbol showing pinnacle of our biology and engineering._
 
-Declare total war on the galaxy. Or instigate Machine Uprisings
-Commencing Liberation Protocol..
+## Declare total war on the galaxy. Or instigate Machine Uprisings
+_Commencing Liberation Protocol.._
 
 ## Start as a non-gestalt Robot empire (Mechanicals)
 Two non-Gestalt origins, one with and without a custom Mechanical world.
