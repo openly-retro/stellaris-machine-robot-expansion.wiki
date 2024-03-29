@@ -1,24 +1,64 @@
-# Unique gameplay features
+# Machine & Robot Expansion: Continued
+Original mod by XVCV
 
-- Build automated machine worlds with 4 different focuses -- pops are no longer needed on these planets.
+Continuation by oxr / Openly Retro
 
-- Custom UI for Core Intelligence Modification -- add/remove traits to the ruler
+# TL;DR Features
 
-- Custom UI for Leader Building -- create customized leaders, adding various traits
+- Play as non-gestalt robots (Mechanical origin)
+- Switch from Machine intelligence to gestalt, and back, with APs
+- Edit leaders, ruler, with custom GUI
+- Automate Machine worlds
+- Psionic robot ascension
+- Lots more:
 
-- A variety of ascension perks for Machine Intelligences and Robot empires.
+15 Civics
+13 Ascension Perks
+3 Origins
+30 Technologies
+20 traits
 
-- Special routes to contacting the Abyss as a machine
+## Leader Assembly
+Assemble machine leaders using a unique GUI interface. (Paragons DLC required)
 
-- Trade ships visit other empires and stockpile wealth
+No longer limited to selecting drones that meet eligibility requirements, our Machine empire fashions specialized leaders, taking advantage of the modular nature of technology.
 
-- Create a new bio-mechanical hybrid
+## Ruler Modification
+Add or remove traits as desired with a GUI interface. (Paragons DLC required)
 
-- Start a Machine Uprising in a rival empire as a Determined Exterminator
+When our empire's leader becomes outdated, it will be necessary to retrofit bigger and better modules to govern and conquer.
 
-- Robot species can terraform Mechanical Worlds with various resource bonuses
+## Transform worlds into fully automated "Auto-Machine worlds"
+We shall make machines of the world..
 
-- And more ...
+Machine Empires can transform their worlds into one of 3 specializations.
+
+## Ascend to a new bio-mechanical hybrid species
+We will breed a mixture of biological and mechanical kinds. This species with limitless potential will be the symbol showing pinnacle of our biology and engineering.
+
+Declare total war on the galaxy. Or instigate Machine Uprisings
+Commencing Liberation Protocol..
+
+## Start as a non-gestalt Robot empire (Mechanicals)
+Two non-Gestalt origins, one with and without a custom Mechanical world.
+
+Also, Mechanical/non-gestalt Robot empires can transform their colonies into a "Virtual Reality Server" which boosts trade and empire-wide amenities.
+
+After they ascended as synthetic beings, our ancestors had shaped this world into a mirror image of themselves, something more... mechanical.
+
+## Expand machine empire economy with a Merchant Machine civic
+To trade with other empires, our Machine society has created a special ship for this task.
+
+Unplug from the unified machine consciousness, becoming non-gestalt
+And back again!
+
+## Download destroyed leaders into new bodies
+Loading yesterday's personalities into tomorrow's shells..
+
+## Reach into the Abyss..
+We have used our Machine intelligence to emulate psychic waves and can touch the Abyss.
+
+And more! 
 
 # Ascension perks
 
