@@ -269,9 +269,11 @@ Districts:
 - Router: Increases administrative capacity by +90 (which helps counteract empire sprawl size)
 - Firewall: Empire-wide deviancy -5 per district
 
-### World-Machine colony automations
+## Colony designations
 
-Each world-machine type has several colony designations available, set up generally to help players focus on stacking a particular resource. There are also "standard" automation settings for each world-machine, which will build districts fairly evenly.
+Each world-machine type has several colony designations available, set up generally to help players focus on stacking a particular resource. There are also "standard" automation settings for each world-machine, which will build districts fairly evenly, including cooling districts.
+
+Using the colony automations with auto-machine worlds is a great quality-of-life improvement for players who don't want much planetary micromanagement.
 
 
 ## Mechanical Worlds
