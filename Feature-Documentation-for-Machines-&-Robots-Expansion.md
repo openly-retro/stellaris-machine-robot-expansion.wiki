@@ -18,6 +18,8 @@ Continuation by oxr / Openly Retro
 30 Technologies
 20 traits
 
+# Core features
+
 ## Leader Assembly
 Assemble machine leaders using a unique GUI interface. (Paragons DLC required)
 
