@@ -3,6 +3,8 @@ Original mod by XVCV
 
 Continuation by oxr / Openly Retro
 
+![Thumnail cover image](https://github.com/openly-retro/stellaris-machine-robot-expansion/blob/3.0a_alpha/gfx_sources/workshop_thumbnail.png)
+
 # TL;DR Features
 
 - Play as non-gestalt robots (Mechanical origin)
