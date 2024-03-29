@@ -285,6 +285,12 @@ The Mechanical World is a terraforming option, not a decision like the auto-mach
 - Mining District: Provides housing, mining jobs. Improves minerals from miners by 1%
 - Agriculture district: Provides housing, farming jobs. Improves food from farmers by 1%
 
+## Virtual Reality Server
+
+Available for the Mechanical origin (Utopia)
+
+The Virtual Reality server converts pops into planetary trade value by way of virtualisation. Additionally, the planet has districts for boosting empire-wide amenities, entertainment, and other bonuses.
+
 # The Abyss
 
 The "Interdimensional Exploration" Ascenscion Perk issues a special project, **Alternate Dimension Entering**.
