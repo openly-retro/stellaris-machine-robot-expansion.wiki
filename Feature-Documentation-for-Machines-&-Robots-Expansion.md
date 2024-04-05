@@ -38,8 +38,12 @@ Much like the leader builder, this GUI focuses on editing the empire's ruler. It
 
 ![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/6d84d6fd-bd2d-4bd7-8831-28a1391af2f0)
 
-
 _When our empire's leader becomes outdated, it will be necessary to retrofit bigger and better modules to govern and conquer._
+
+## Councilor Editor (New in Continuation)
+
+- New tech following Core Modification and Leader Building
+- Custom GUI to edit each councilor, adding and removing traits
 
 ## Transform worlds into fully automated "Auto-Machine worlds"
 We shall make machines of the world..
@@ -57,7 +61,7 @@ Two non-Gestalt origins, one with and without a custom Mechanical world.
 
 Also, Mechanical/non-gestalt Robot empires can transform their colonies into a "Virtual Reality Server" which boosts trade and empire-wide amenities.
 
-After they ascended as synthetic beings, our ancestors had shaped this world into a mirror image of themselves, something more... mechanical.
+_After they ascended as synthetic beings, our ancestors had shaped this world into a mirror image of themselves, something more... mechanical._
 
 ## Expand machine empire economy with a Merchant Machine civic
 To trade with other empires, our Machine society has created a special ship for this task.
