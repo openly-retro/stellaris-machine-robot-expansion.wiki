@@ -33,3 +33,9 @@ This Machine empire has received instructions from the Abyss to reformat the gal
 ### Related civic: "\<NAME TBD\>" 
 
 Consumes planets and other galactic bodies slowly over time, converting the harvested matter into useful resources. Lifeforms inhabiting worlds targeted for deconstruction will be safely ejected into space.
+
+# Ascension Perks
+
+## M.A.M.P.
+
+(M)aximally (A)utomated (M)inimally (P)opulated unlocks Citizen Frames. Pops are converted into giant civilian mechs, which can produce the output of 2, 5, and 10 regular pops per advancement. Upkeep and housing are scaled appropriately. For Machine and Robot empires wishing to have fewer, more efficient pops.
