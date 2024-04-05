@@ -23,3 +23,13 @@ This Mechanical empire is ... primitive. Just barely made it to the stars with t
 ## Origin: "Catalogue Index"
 
 This Machine empire serves a vast Brain, surveying, inspecting, sampling, and probing everything in the galaxy to satisfy the Brain's demands for knowledge. Cataloguing species, surveying alien cities, sampling asteroids, performing every errand the Brain demands. And in return the Brain provides powerful bonuses when its cataloguing quotas are met, providing its cataloguers with research points, resources, ships, and nearly everything needed to flourish. The Brain's thirst for knowledge seems endless. But is it? What will happen when the Brain decides it has had enough?
+
+## Origin: "Stellar Reapers"
+
+_Thanks to members of the Modding Den, ArchmageMC & Wymorlon for the inspiration._
+
+This Machine empire has received instructions from the Abyss to reformat the galaxy. Emptiness is order, and space shall be rid of its disorder. Planets, asteroids, suns, all will be deconstructed, processed, and archived. Organics, and perhaps even other machines, will also be fed to the <NAME TBD>, the empire's homeworld superstructure, which processes all universal matter and powers this empire. Other empires should keep a watch out lest their own planets be secretly devoured from within. At what point will this empire be considered a menace?
+
+### Related civic: "<NAME TBD>" 
+
+Consumes planets and other galactic bodies slowly over time, converting the harvested matter into useful resources. Lifeforms inhabiting worlds targeted for deconstruction will be safely ejected into space.
