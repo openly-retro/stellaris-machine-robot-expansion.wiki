@@ -30,9 +30,9 @@ _Thanks to members of the Modding Den, ArchmageMC & Wymorlon for the inspiration
 
 This Machine empire has received instructions from the Abyss to reformat the galaxy. Emptiness is order, and space shall be rid of its disorder. Planets, asteroids, suns, all will be deconstructed, processed, and archived. Organics, and perhaps even other machines, will also be fed to the \<NAME TBD\>, the empire's homeworld superstructure, which processes all universal matter and powers this empire. Other empires should keep a watch out lest their own planets be secretly devoured from within. At what point will this empire be considered a menace?
 
-### Related civic: "\<NAME TBD\>" 
+### Related civic: "Astrophage" 
 
-Consumes planets and other galactic bodies slowly over time, converting the harvested matter into useful resources. Lifeforms inhabiting worlds targeted for deconstruction will be safely ejected into space.
+This empire derives its resources from deconstructing planets and other galactic bodies slowly over time. Lifeforms inhabiting worlds targeted for deconstruction will be safely jettisoned into space.
 
 ## Ascension Perks
 
