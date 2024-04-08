@@ -1,6 +1,7 @@
 # Expansion of existing content
 
 - Auto-machine world ringworlds and habitats
+- Custom GUI for species modification, 
 
 # New in Continuation
 
@@ -45,3 +46,9 @@ This empire derives its resources from deconstructing planets and other galactic
 _Our machine empire will begin the process of investigating what a soul is. The Cognitive Node has indicated a nonzero probability of the existence of a G.O.D. particle that may yield further results. We will search and probe the galaxy for more information, that we will compute the concept of a soul, and other empires will no longer regard us as soulless machines._
 
 A storyline in which players hunt for clues and complete manufacturing & research goals to attempt to synthesize a "soul." May charm or enrage Spiritualist empires. Fallen Empires will have different responses. And an extragalactic force will be closely watching the results...
+
+## Edicts
+
+### Councilor Node Overdrive
+
+Depending on which councilor node is boosted, Machine empires will receive various bonuses, and penalties. For example, boosting the Legion Node will improve fleet attack power, army attack power, but reduce research (Cognitive penalty) reduce pop assembly speed (Growth penalty) and increase Job upkeep (Regulatory penalty). Costs influence and uses unity upkeep while the effects are active. It is time limited and can be used every X years.
