@@ -34,8 +34,14 @@ This Machine empire has received instructions from the Abyss to reformat the gal
 
 Consumes planets and other galactic bodies slowly over time, converting the harvested matter into useful resources. Lifeforms inhabiting worlds targeted for deconstruction will be safely ejected into space.
 
-# Ascension Perks
+## Ascension Perks
 
-## M.A.M.P.
+### M.A.M.P.
 
 (M)aximally (A)utomated (M)inimally (P)opulated unlocks Citizen Frames. Pops are converted into giant civilian mechs, which can produce the output of 2, 5, and 10 regular pops per advancement. Upkeep and housing are scaled appropriately. For Machine and Robot empires wishing to have fewer, more efficient pops.
+
+## Artifact Storyline: "Artificial Soul"
+
+_Our machine empire will begin the process of investigating what a soul is. The Cognitive Node has indicated a nonzero probability of the existence of a G.O.D. particle that may yield further results. We will search and probe the galaxy for more information, that we will compute the concept of a soul, and other empires will no longer regard us as soulless machines._
+
+A storyline in which players hunt for clues and complete manufacturing & research goals to attempt to synthesize a "soul." May charm or enrage Spiritualist empires. Fallen Empires will have different responses. And an extragalactic force will be closely watching the results...
