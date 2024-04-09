@@ -1,7 +1,6 @@
 # Expansion of existing content
 
 - Auto-machine world ringworlds and habitats
-- Custom GUI for species modification, 
 
 # New in Continuation
 
