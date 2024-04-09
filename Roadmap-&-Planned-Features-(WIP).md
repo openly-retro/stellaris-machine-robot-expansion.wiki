@@ -14,7 +14,7 @@ A pre-FTL Machine origin taking place on an ocean world. Former deep-sea mining 
 
 ## Origin: "Nanomachines / Nanoswarm" (Name to be finalized)
 
-A Machine playstyle in which pops are rapidly assembled, but are used up to create buildings, ships, and space structures. Colonizing new worlds will be a challenge for the nanomachine empire in the early game as it learns to adapt to the various planet types. Nanites play a role in this empire's functions. Nanotech is highly desired and this empire may quickly become a feast for power-hungry empires. If this empire can discover what lies behind the locked parts of its memory vaults, perhaps its ships can become more than just debris piles waiting to be scooped up.
+A Machine playstyle in which pops are rapidly assembled, but are the primary "resource" (they are used up) for creating buildings, ships, and space structures. Colonizing new worlds will be a challenge for the nanomachine empire in the early game as it learns to adapt to the various planet types. Nanites play a role in this empire's functions. Nanotech is highly desired and this empire may quickly become a feast for power-hungry empires. If this empire can discover what lies behind the locked parts of its memory vaults, perhaps its ships can become more than just debris piles waiting to be scooped up.
 
 ## Origin: "Clankerbots"
 
