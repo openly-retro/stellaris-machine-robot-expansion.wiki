@@ -7,7 +7,7 @@
 
 ## Origin: "Orphaned Automated Process"
 
-An automation-focused origin starting on an auto-machine world, with minimal pops. Expanding or starting new auto-machine colonies requires "World Cores" which the player will manufacture, after recovering/discovering the tech. Features pop-less planet buildings, and new storyline with a potential friend/foe. Potentially includes a new form of government, "Planetary Intelligence".
+An automation-focused origin starting on an auto-machine world, with minimal pops. Expanding or starting new auto-machine colonies requires "World Cores" which the player will manufacture, after recovering/discovering the tech. Features pop-less planet buildings, and new storyline with a potential friend/foe. ~~Potentially includes a new form of government, "Planetary Intelligence".~~
 
 ## Origin: "Deep-Sea Miners"
 
