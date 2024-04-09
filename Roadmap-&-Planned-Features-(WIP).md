@@ -7,7 +7,7 @@
 
 ## Origin: "Orphaned Automated Process"
 
-An automation-focused origin starting on an auto-machine world, with minimal pops. Expanding or starting new auto-machine colonies requires "World Cores" which the player will manufacture, after recovering/discovering the tech. Features pop-less planet buildings, and new storyline with a potential friend/foe. ~~Potentially includes a new form of government, "Planetary Intelligence".~~
+An automation-focused origin starting on an auto-machine world, with minimal pops. Expanding or starting new auto-machine colonies requires "World Cores" which the player will manufacture, after recovering/discovering the tech. Features pop-less planet buildings, and new storyline with a potential friend/foe.
 
 ## Origin: "Deep-Sea Miners"
 
@@ -29,7 +29,7 @@ This Machine empire serves a vast Brain, surveying, inspecting, sampling, and pr
 
 _Thanks to members of the Modding Den, ArchmageMC & Wymorlon for the inspiration._
 
-This Machine empire has received instructions from the Abyss to reformat the galaxy. Emptiness is order, and space shall be rid of its disorder. Planets, asteroids, suns, all will be deconstructed, processed, and archived. Organics, and perhaps even other machines, will also be fed to the \<NAME TBD\>, the empire's homeworld superstructure, which processes all universal matter and powers this empire. Other empires should keep a watch out lest their own planets be secretly devoured from within. At what point will this empire be considered a menace?
+This Machine empire has received instructions from the Abyss to reformat the galaxy to the lowest energy levels possible. Emptiness is order, and space shall be rid of its disorder. Planets, asteroids, suns, all will be deconstructed, processed, and archived. Organics, and perhaps even other machines, will also be fed to the \<NAME TBD\>, the empire's homeworld superstructure, which processes all universal matter and powers this empire. Other empires should keep a watch out lest their own planets be secretly devoured from within. At what point will this empire be considered a menace?
 
 ### Related civic: "Astrophage" 
 
@@ -39,16 +39,10 @@ This empire derives its resources from deconstructing planets and other galactic
 
 ### M.A.M.P.
 
-(M)aximally (A)utomated (M)inimally (P)opulated unlocks Citizen Frames, a Machine paradigm in which pops are fitted with larger and larger working bodies (frames), making them capable of job output equal to 2, 5 and 10 times that of a non-frame Machine. Upkeep and housing are scaled appropriately, for these work-saving "mecha" have demanding upkeep. For Machine and Robot empires wishing to have fewer, more efficient pops.
+(M)aximally (A)utomated (M)inimally (P)opulated unlocks Citizen Frames, a Machine paradigm in which pops are fitted with larger and larger working bodies (frames), making them capable of job output equal to 2, 5 and 10 times that of a non-frame Machine. Upkeep and housing are scaled appropriately, for these work-saving giants have demanding upkeep. For Machine and Robot empires wishing to have fewer, more efficient pops.
 
 ## Artifact Storyline: "Artificial Soul"
 
 _Our machine empire will begin the process of investigating what a soul is. The Cognitive Node has indicated a nonzero probability of the existence of a G.O.D. particle that may yield further results. We will search and probe the galaxy for more information, that we will compute the concept of a soul, and other empires will no longer regard us as soulless machines._
 
 A storyline in which players hunt for clues and complete manufacturing & research goals to attempt to synthesize a "soul." May charm or enrage Spiritualist empires. Fallen Empires will have different responses. And an extragalactic force will be closely watching the results...
-
-## Edicts
-
-### Councilor Node Overdrive
-
-Depending on which councilor node is boosted, Machine empires will receive various bonuses, and penalties. For example, boosting the Legion Node will improve fleet attack power, army attack power, but reduce research (Cognitive penalty) reduce pop assembly speed (Growth penalty) and increase Job upkeep (Regulatory penalty). Costs influence and uses unity upkeep while the effects are active. It is time limited and can be used every X years.
