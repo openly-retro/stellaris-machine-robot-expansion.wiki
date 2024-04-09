@@ -11,7 +11,7 @@ An automation-focused origin starting on an auto-machine world, with minimal pop
 
 ## Origin: "Deep-Sea Miners"
 
-A pre-FTL Machine origin taking place on an ocean world. Former deep-sea mining machines have gained sentience. Players will explore the ocean world, fight off various sea creatures, realize new tech, and discover the mysteries buried deep in their home planet. What they discover can help them ascend to the stars, if they wish.
+A pre-FTL Machine origin taking place on an ocean world. Former deep-sea mining machines have gained sentience after being left alone to operate autonomously. Players will explore the ocean world, fight off various sea creatures, realize new tech, and discover the mysteries buried deep in their home planet. What they discover can help them ascend to the stars, if they wish.
 
 ## Origin: "Nanomachines / Nanobots" (Name to be finalized)
 
