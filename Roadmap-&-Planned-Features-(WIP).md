@@ -1,6 +1,7 @@
 # Expansion of existing content
 
 - Auto-machine world ringworlds and habitats
+- Continued bugfixes and requested improvements to the core features of the original mod
 
 # New in Continuation
 
