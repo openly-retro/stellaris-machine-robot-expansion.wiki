@@ -38,7 +38,7 @@ This empire derives its resources from deconstructing planets and other galactic
 
 ### M.A.M.P.
 
-(M)aximally (A)utomated (M)inimally (P)opulated unlocks Citizen Frames. Pops are converted into giant civilian mechs, which can produce the output of 2, 5, and 10 regular pops per advancement. Upkeep and housing are scaled appropriately. For Machine and Robot empires wishing to have fewer, more efficient pops.
+(M)aximally (A)utomated (M)inimally (P)opulated unlocks Citizen Frames, a Machine paradigm in which pops are fitted with larger and larger working bodies (frames), making them capable of job output equal to 2, 5 and 10 times that of a non-frame Machine. Upkeep and housing are scaled appropriately, for these work-saving "mecha" have demanding upkeep. For Machine and Robot empires wishing to have fewer, more efficient pops.
 
 ## Artifact Storyline: "Artificial Soul"
 
