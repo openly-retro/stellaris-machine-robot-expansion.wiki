@@ -13,7 +13,7 @@ An automation-focused origin starting on an auto-machine world, with minimal pop
 
 A pre-FTL Machine origin taking place on an ocean world. Former deep-sea mining machines have gained sentience. Players will explore the ocean world, fight off various sea creatures, realize new tech, and discover the mysteries buried deep in their home planet. What they discover can help them ascend to the stars, if they wish.
 
-## Origin: "Nanomachines / Nanoswarm" (Name to be finalized)
+## Origin: "Nanomachines / Nanobots" (Name to be finalized)
 
 A Machine playstyle in which pops are rapidly assembled, but are the primary "resource" (they are used up) for creating buildings, ships, and space structures. Colonizing new worlds will be a challenge for the nanomachine empire in the early game as it learns to adapt to the various planet types. Nanites play a role in this empire's functions. Nanotech is highly desired and this empire may quickly become a feast for power-hungry empires. If this empire can discover what lies behind the locked parts of its memory vaults, perhaps its ships can become more than just debris piles waiting to be scooped up.
 
@@ -25,7 +25,7 @@ This Mechanical empire is ... primitive. Just barely made it to the stars with t
 
 This Machine empire serves a vast Brain, surveying, inspecting, sampling, and probing everything in the galaxy to satisfy the Brain's demands for knowledge. Cataloguing species, surveying alien cities, sampling asteroids, performing every errand the Brain demands. And in return the Brain provides powerful bonuses when its cataloguing quotas are met, providing its cataloguers with research points, resources, ships, and nearly everything needed to flourish. The Brain's thirst for knowledge seems endless. But is it? What will happen when the Brain decides it has had enough?
 
-## Origin: "Stellar Reapers"
+## Origin: "Zero-Point Protocol" (name TBD)
 
 _Thanks to members of the Modding Den, ArchmageMC & Wymorlon for the inspiration._
 
