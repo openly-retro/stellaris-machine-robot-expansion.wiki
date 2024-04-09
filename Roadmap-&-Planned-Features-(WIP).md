@@ -1,7 +1,7 @@
 # Expansion of existing content
 
 - Auto-machine world ringworlds and habitats
-- Continued bugfixes and requested improvements to the core features of the original mod
+- Continued bugfixes and requested improvements to the core features of the original mod. This will be facilitated by checking Steam comments on the mod and also taking bug reports in the discord channel
 
 # New in Continuation
 
