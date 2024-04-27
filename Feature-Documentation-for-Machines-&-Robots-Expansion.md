@@ -9,9 +9,9 @@ Continuation by oxr / Openly Retro
 
 - Play as non-gestalt robots (Mechanical origin)
 - Switch from Machine intelligence to gestalt, and back, with APs
-- Edit leaders, ruler, with custom GUI
+- Edit leaders, rulers, and gestalt councilor nodes with custom GUIs
 - Automate Machine worlds
-- Psionic robot ascension
+- Psionic robot ascension & Abyss interactions
 - Lots more:
 
 15 Civics
@@ -152,8 +152,6 @@ _Our duty is to let our organic masters find their true pleasures, not from indo
 Effects:
 - Will unlock new buildings and jobs for Bio-Trophy pops
 
-xvcv_mdlc_ap_mechanical_worlds
-
 ## War Protocol: Total War
 
 **Common Ascension Perk**
@@ -220,11 +218,13 @@ Effects:
 
 ## Distributed Multikernel
 
+_New in Continuation_
+
 This AP unlocks creating vassals from sectors for Machine intelligence empires.
 
 ## M.A.M.P. Frames
 
-**Under active development**
+_New in Continuation_ : Under active development
 
 _Maximally Automated, Minimally Populated: A chassis design paradigm for empires wishing to have fewer, more efficient pops._
 
@@ -242,6 +242,19 @@ Planned changes & improvements:
 - Automated pop construction via edict
 - Additional Frames Cat 2 and 3, 5x and 10x output, respectively
 - Planetary pop limit restrictions similar to clone soldiers
+
+Perk
+![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/0227038b-dce6-4cd8-bf04-01241f6feafa)
+
+Situation Log
+![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/61af5ef0-c225-4e4d-a3e0-1114db7e5b53)
+
+Decision
+![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/72f4b7d7-34e4-4215-9cf6-f5cc34130a08)
+
+Pop output sample
+![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/b0a04181-61fd-4986-9c3d-e9a91db0dc06)
+
 
 # Origins
 
