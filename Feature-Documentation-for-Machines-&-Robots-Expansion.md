@@ -218,6 +218,18 @@ Effects:
 - Pop assembly speed: +10%
 - Modify species special project cost: -33%
 
+## M.A.M.P. Frames
+
+This ascension perk starts a small series of situations that unlock a new Machine species that is constructed via planetary decision only, not through regular pop assembly. The MAMP Species has 2x job output, but requires 2x upkeep as well as housing and amenities. Currently, Cat 1 (Category 1) Frames are available, and Cat 2 and Cat 3 are on the way.
+
+M.A.M.P. Frames are a type of Machine species, so they cannot be amalgamated, but they also cannot be modified (traits can't be changed).
+
+Effects:
+
+- New planetary building: M.A.M.P. Assembly Bay
+- New planetary decision: Build Cat 1 M.A.M.P. Frame
+- New species: M.A.M.P. Cat 1 Frame 
+
 # Origins
 
 ## Synthetic Ascended (Requires Utopia DLC)
