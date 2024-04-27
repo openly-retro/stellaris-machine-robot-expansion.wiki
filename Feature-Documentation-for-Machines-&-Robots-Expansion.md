@@ -244,15 +244,19 @@ Planned changes & improvements:
 - Planetary pop limit restrictions similar to clone soldiers
 
 Perk
+
 ![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/0227038b-dce6-4cd8-bf04-01241f6feafa)
 
 Situation Log
+
 ![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/61af5ef0-c225-4e4d-a3e0-1114db7e5b53)
 
 Decision
+
 ![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/72f4b7d7-34e4-4215-9cf6-f5cc34130a08)
 
 Pop output sample
+
 ![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/b0a04181-61fd-4986-9c3d-e9a91db0dc06)
 
 
