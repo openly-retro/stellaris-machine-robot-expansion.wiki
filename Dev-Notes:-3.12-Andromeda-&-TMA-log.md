@@ -36,3 +36,6 @@ is_gestalt = {
 
 ```
 
+Species Archetype <- Species Classes <- Portrait set
+
+Portrait set name does not seem to matter. Just that it referenes a valid species class.
