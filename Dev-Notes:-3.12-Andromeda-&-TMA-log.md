@@ -1,0 +1,38 @@
+```
+is_cyborg_empire = {
+	owner_species = { has_trait = trait_cybernetic }
+}
+
+is_mechanical_empire = {
+	OR = {
+		owner_species = { has_trait = trait_mechanical }
+		has_country_flag = synthetic_empire
+	}
+}
+
+is_robot_empire = {
+	OR = {
+		owner_species = { has_trait = trait_mechanical }
+		owner_species = { has_trait = trait_machine_unit }
+		has_country_flag = synthetic_empire
+		has_authority = auth_machine_intelligence
+	}
+}
+
+is_individual_machine = {
+	founder_species = {
+		is_archetype = MACHINE
+	}
+	is_gestalt = no
+}
+
+is_machine_empire = {
+	has_authority = auth_machine_intelligence
+}
+
+is_gestalt = {
+	has_ethic = ethic_gestalt_consciousness
+}
+
+```
+
