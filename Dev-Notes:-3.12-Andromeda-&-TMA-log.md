@@ -38,4 +38,15 @@ is_gestalt = {
 
 Species Archetype <- Species Classes <- Portrait set
 
-Portrait set name does not seem to matter. Just that it referenes a valid species class.
+Portrait set name does not seem to matter. Just that it references a valid species class.
+
+
+# Testing
+
+## Bio-Robot
+1. Empire creation screen
+2. Select Mechanical species, pick portrait
+3. Continue creating empire
+4. See error message about picking Mechanical species, because origin is required
+5. Select either of the Mechanical origins
+6. Start game
