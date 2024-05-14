@@ -52,3 +52,4 @@ Portrait set name does not seem to matter. Just that it references a valid speci
 4. See error message about picking Mechanical species, because origin is required
 5. Select either of the Mechanical origins
 6. Start game
+7. Assert leaders have Synth trait and pops have Mechanical trait
