@@ -53,3 +53,12 @@ Portrait set name does not seem to matter. Just that it references a valid speci
 5. Select either of the Mechanical origins
 6. Start game
 7. Assert leaders have Synth trait and pops have Mechanical trait
+
+## AP Restrictions
+|    AP Name              | Gestalt only |
+|:------------------------|:-------------|
+| Distributed Multikernel | Yes |
+| Self-Assembling Colony Ship | Yes |
+| Source Code Reprogramming | Yes |
+| World-Machines | Yes |
+
