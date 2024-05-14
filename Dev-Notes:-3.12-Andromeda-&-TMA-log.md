@@ -1,3 +1,5 @@
+# Info / catch-all
+## empire triggers
 ```
 is_cyborg_empire = {
 	owner_species = { has_trait = trait_cybernetic }
@@ -35,7 +37,7 @@ is_gestalt = {
 }
 
 ```
-
+## Species
 Species Archetype <- Species Classes <- Portrait set
 
 Portrait set name does not seem to matter. Just that it references a valid species class.
