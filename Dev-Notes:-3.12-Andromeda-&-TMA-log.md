@@ -49,7 +49,7 @@ Portrait set name does not seem to matter. Just that it references a valid speci
 - one option is to duplicate the tradition, make a origin-only tradition tree
 - situation_transformation is for Machines and is not related to this
 
-- event windows: 10% ruler output, specialsit output, worker output, or 5% output of all w/ Identity Complex
+- event windows: 10% ruler output, specialist output, worker output, or 5% output of all w/ Identity Complex
 - heritage site: blocker which returns 2 mech pops "old towns"
 - edict: subsidized identity backups
 - edict: optimized identity copies
