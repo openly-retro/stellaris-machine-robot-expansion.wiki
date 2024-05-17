@@ -42,6 +42,32 @@ Species Archetype <- Species Classes <- Portrait set
 
 Portrait set name does not seem to matter. Just that it references a valid species class.
 
+# More notes
+
+- tr_synthetics_adopt in TMA is available ONLY if the ap_synthetic_evolution is chosen
+- giving the tr_synthetics tradition triggers the synthesizing situation
+- one option is to duplicate the tradition, make a origin-only tradition tree
+- situation_transformation is for Machines and is not related to this
+
+- event windows: 10% ruler output, specialsit output, worker output, or 5% output of all w/ Identity Complex
+- heritage site: blocker which returns 2 mech pops "old towns"
+- edict: subsidized identity backups
+- edict: optimized identity copies
+- tech_identity_copies
+- identity designer gives +1 pop assembly emprie-wide
+- event window: diversify identities
+- option 1: give identity_fusion, identity_initialization available
+- option 2: give identity initialization, identity fusion available
+- COMPLETION: flag synthetic_traditions_unlocked (event synth.4)
+- FLAGS: advanced_identity_creation, edict_optimized_identity_creation
+
+
+
+workaround
+
+- give tech_synthetic_workers
+- build building_identity_complex
+
 
 # Testing
 
