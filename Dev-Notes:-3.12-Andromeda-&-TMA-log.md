@@ -93,3 +93,8 @@ workaround
 - Synthetic Ascension for machine empires (Synthetic Dawn OR Machine Age)
 - Gestalt Machines (Synthetic Dawn OR Machine age OR Utopia)
 - Machine portraits (Synthetic Dawn OR Machine Age)
+
+APs:
+- flesh is weak: Utopia OR Machine Age
+- organo machine interfacing: Utopia OR Machine Age
+- synthetic evolution: Utopia OR Machine Age
