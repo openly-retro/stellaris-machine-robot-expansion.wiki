@@ -88,3 +88,8 @@ workaround
 | Source Code Reprogramming | Yes |
 | World-Machines | Yes |
 
+## DLC Feature changes
+- Synthetic Ascension for regular empires (Utopia OR Machine Age)
+- Synthetic Ascension for machine empires (Synthetic Dawn OR Machine Age)
+- Gestalt Machines (Synthetic Dawn OR Machine age OR Utopia)
+- Machine portraits (Synthetic Dawn OR Machine Age)
