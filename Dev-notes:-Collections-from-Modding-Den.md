@@ -17,3 +17,6 @@ Yeah, you REALLY want to have a good grasp of math if you are going to work with
 As for mtth factors, ALL factors that can affect the outcome are always applied multiplicatively
 Have 20 .75s?  Your mtth is quartered 20 times. 
 So 5000 quartered 20 times ends up as 16ish, not a negative value or clamped at 0 or 1
+
+----
+![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/64ff4b85-ef94-4345-a4e5-3a6cdd3c5400)
