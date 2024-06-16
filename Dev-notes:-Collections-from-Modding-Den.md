@@ -20,3 +20,46 @@ So 5000 quartered 20 times ends up as 16ish, not a negative value or clamped at 
 
 ----
 ![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/64ff4b85-ef94-4345-a4e5-3a6cdd3c5400)
+
+----
+Gladry
+ — 
+Today at 1:29 PM
+Im great at inlines, not in TTFT's class, but better than many.
+If I were to make 5, I would, yes, use inlines for it
+I would prefer not to do it that way if possible.
+here is, for example, on of my buildings current inlines.
+
+    inline_script = {
+        script    = iscience_dcp 
+    
+        tier    = "two"
+        reqtech = "tech_that_science"
+        conversions = "        "
+
+        POPS    = 2.5    # multiply x regular jobs * 1.25
+        RSRC0    = "sr_dark_matter"
+        RSRC1    = "exotic_gases"
+        NRG    = 2.5 #multiplication factor for energy/minerals
+    }
+
+ 
+I find multiple versions of everything....inelegant.
+
+    resources = {
+        category = planet_districts$type$
+        upkeep = {
+            $rsrc0$     = @[ $kbase$ ]
+            $rsrc1$     = @[ $kbase$ * 0.7) ]
+            $strat$     = @[ $kbase$ * 0.5 ]
+            energy     = @[ $kbase$ * $nrg$) ]
+        }
+        cost = {
+            trigger = { always = yes }
+            $rsrc0$     = @[ $pcost$ * $pops$ ]
+            $rsrc1$     = @[ $pcost$ * $pops$ * 0.75 ]
+            $strat$     = @[ $pcost$ * $pops$ * 0.50 ]
+            minerals = @[ $pcost$ * $pops$ * 0.90 * $nrg$ ]
+            energy     = @[ $pcost$ * $pops$ * $nrg$*3 ]
+            $factors$ 
+        }
