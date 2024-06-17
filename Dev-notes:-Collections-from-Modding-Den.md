@@ -63,3 +63,6 @@ I find multiple versions of everything....inelegant.
             energy     = @[ $pcost$ * $pops$ * $nrg$*3 ]
             $factors$ 
         }
+
+----
+![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/668ce20a-b9e1-4617-8a50-e4bfc154b2fd)
