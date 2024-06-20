@@ -69,3 +69,10 @@ I find multiple versions of everything....inelegant.
 
 ----
 ![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/ce82855f-4a8e-4d1a-a22d-53a176f917b4)
+
+----
+![image](https://github.com/openly-retro/stellaris-machine-robot-expansion/assets/3236094/46ee9966-8938-4c85-b377-7ba8a7e8cba4)
+
+https://discord.com/channels/378985949373399040/379554282204168193/1253245274785185843
+
+----
