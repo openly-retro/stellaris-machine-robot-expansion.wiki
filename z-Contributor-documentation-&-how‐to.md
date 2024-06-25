@@ -2,7 +2,7 @@ These docs will be for modders to be able to extend certain features, and mainta
 
 # Get started
 
-[Get set up with git, Stellaris, and this mod](https://github.com/openly-retro/stellaris-machine-robot-expansion/wiki/Get-set-up-with-this-mod,-git,-and-Stellaris)
+[Get set up with git, Stellaris, and this mod](https://github.com/openly-retro/stellaris-machine-robot-expansion/wiki/3.-Get-set-up-with-this-mod,-git,-and-Stellaris)
 
 # How issues are organized
 
