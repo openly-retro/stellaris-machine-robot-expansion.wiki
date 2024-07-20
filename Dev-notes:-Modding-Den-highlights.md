@@ -76,3 +76,8 @@ I find multiple versions of everything....inelegant.
 https://discord.com/channels/378985949373399040/379554282204168193/1253245274785185843
 
 ----
+
+![image](https://github.com/user-attachments/assets/6eacbcca-8a4a-4ebb-ac4b-20938bd5c78e)
+
+https://discord.com/channels/378985949373399040/499742235949006868/1226512106417950791
+
