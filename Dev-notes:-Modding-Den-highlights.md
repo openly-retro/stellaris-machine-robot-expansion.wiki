@@ -81,3 +81,25 @@ https://discord.com/channels/378985949373399040/379554282204168193/1253245274785
 
 https://discord.com/channels/378985949373399040/499742235949006868/1226512106417950791
 
+---
+
+About overwrites
+
+MingCR wrote: https://discord.com/channels/378985949373399040/379554282204168193/1248393698916565043 
+
+for example
+lets say the trigger you wanna check just checks for a specific planet class. lets say a desert planet
+
+    some_modded_trigger = { is_planet_class = pc_desert }
+
+
+then you make a trigger like this with the same name in a file that starts with "!!!!!_" (scripted triggers are lios, so this will probably get loaded before what youre checking and therefore will get overwritten)
+
+    some_modded_trigger = { always = no }
+
+
+then you spawn in a desert planet and check the trigger on it (you can delete the planet afterwards). the return value of the trigger is equivalent to whether or not it exists.
+can be expanded to arbitraily complex situations, you just need to make sure that
+
+- your filename has more ! at the beginning than theirs
+- youre checking the trigger on a scope that you know the return value of and have made your trigger return the exact opposite
