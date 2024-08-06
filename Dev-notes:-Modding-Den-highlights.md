@@ -103,3 +103,29 @@ can be expanded to arbitraily complex situations, you just need to make sure tha
 
 - your filename has more ! at the beginning than theirs
 - youre checking the trigger on a scope that you know the return value of and have made your trigger return the exact opposite
+
+----
+About organizing mod files and scripted effects
+
+https://discord.com/channels/378985949373399040/379554282204168193/1270093116304658464
+
+MingCR
+ — 
+Today at 2:56 PM
+thats why, for my bigger projects, i often set up folder structures with triggers and effects put into folders with a scope name.
+and then i make sure to only ever use stuff from the correct folder.
+if im in a species scope eg, i only do
+
+    #include "shared_effects/species/do_something.txt"
+
+
+even if stuff from other scopes would work.
+if something works across scopes, i always explicitely copy it and dont make any assumptions.
+so in files like shared_effects/pop/so_something.txt id put
+
+    #include "../species/do_something.txt"
+
+
+but id never assume any multi-scope compatibility without explicitely having it in the internal structure, id never include species/ txts inside a pop scope directly.
+then oopsies like that can litearally never happen.
+i cant believe my modding environment is more organized than the literal game itself
