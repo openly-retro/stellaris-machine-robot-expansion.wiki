@@ -1,3 +1,12 @@
+# General enlightenments:
+
+- using `@prev` or `@scope` at the end of an event_target, or var, will substitute the game's ID for that object 
+
+----
+
+# From the Den
+
+
 Gladry
  — 
 06/09/2024 9:15 PM
