@@ -38,6 +38,8 @@ Standard approach: 150 / 5 progrss/mo = 900 days (2.5 yrs) . 20 energy/mo = 600 
 |------|--------|----------|--------|
 | 1080 (3 yrs) | 5000 | | 1500 |
 
+3 years = 36 months / 5000 energy = 138.8 energy/mo . 41.6 alloys/mo
+
 ### Summary: Time to Auto-World Machine
 
 With AP : 9000 days (25 years), 12000 energy, 2000 minerals
