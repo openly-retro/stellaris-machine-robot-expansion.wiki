@@ -64,9 +64,9 @@ With Origin : 13 years, 10000 energy, 1500 alloys
 | WM AP | Auto-Machine World | Machine World (T2) | Terraform | 1800 | 2500 E | done by XVCV |
 | WM AP | Auto-Machine World | T3 World | Terraform | 1800 | 2500 E | done by XVCV |
 | WM AP | T3 World | T3 World | Terraform | 1800 | 2500 E | done by XVCV |
-| WM AP | T3 World | Auto-Machine World | 1800 | 2500 E | Requires Machine World AP |
-| WM AP | Ringworld | Auto-Ringworld | 7200 | 2500 E | done |
-| WM AP | Auto-Ringworld | Ringworld | ? | ? | TODO |
+| WM AP | T3 World | Auto-Machine World | Terraform | 1800 | 2500 E | Requires Machine World AP |
+| WM AP | Ringworld | Auto-Ringworld | Terraform | 7200 | 2500 E | done |
+| WM AP | Auto-Ringworld | Ringworld | Terraform | ? | ? | TODO |
 | Origin | Solid World | Auto-Machine World | Decision | 3600 | 1 WMC |
 | Origin | Machine World (T2) | Auto-Machine World | Decision | 1800 | 1 WMC | TODO: Requires Machine World AP |
 | Origin | Ruined Machine World | Auto-Machine World | Situation | 1800-3600 | 700 E | TODO: lengthen time, raise cost |
