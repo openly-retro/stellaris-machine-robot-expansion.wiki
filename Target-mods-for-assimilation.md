@@ -2,6 +2,8 @@ Synthetic Age Mastery -- https://steamcommunity.com/sharedfiles/filedetails/?id=
 
 Spark AI rebellion (I always wanted to be able to ignite an machine uprising and then go to war with that empire in order to protect and vassalize the machine uprising) >:D This mod will be a good start, perhaps? - https://steamcommunity.com/sharedfiles/filedetails/?id=2635324412
 
+Sith's Machine World Expansion - https://steamcommunity.com/sharedfiles/filedetails/?id=1160205047
+
 # PORTRAITS
 
 Playable Robots (from 2016) - https://steamcommunity.com/sharedfiles/filedetails/?id=681553348
@@ -15,6 +17,8 @@ Floating Drone Robot Portraits - https://steamcommunity.com/sharedfiles/filedeta
 synthetic ai traits - https://steamcommunity.com/sharedfiles/filedetails/?id=940518415 for the portraits at least
 
 (Animated synthetics expanded + Space Dragons ascention compatability patch) - https://steamcommunity.com/sharedfiles/filedetails/?id=952210175
+
+Mythos Simulacrum Portrait Pack - if it doesnt contain copyright art - https://steamcommunity.com/sharedfiles/filedetails/?id=1313214123&searchtext=
 
 # SHIPSETS
 
