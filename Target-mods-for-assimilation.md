@@ -44,3 +44,5 @@ Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfil
 AA's Cyborg Ascendance (3.4) - https://steamcommunity.com/workshop/filedetails/?id=2845034078
 
 AA's Cyborgs Species Pack - https://steamcommunity.com/workshop/filedetails/?id=2848382232
+
+jasonpepe's Psionic Species Expansion - https://steamcommunity.com/workshop/filedetails/?id=2461999384
