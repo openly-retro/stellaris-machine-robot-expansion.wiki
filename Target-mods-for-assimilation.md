@@ -22,6 +22,8 @@ Mythos Simulacrum Portrait Pack - if it doesnt contain copyright art - https://s
 
 Mechroids 2 Ultimate Patch - https://steamcommunity.com/sharedfiles/filedetails/?id=2777287289
 
+Androids Expanded (v3.12.*) - cant tell if it's still active - https://steamcommunity.com/sharedfiles/filedetails/?id=3243648029
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
@@ -39,7 +41,7 @@ ALPHA ASH CityScapes (2.0/2.1) - https://steamcommunity.com/sharedfiles/filedeta
 Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfiles/filedetails/?id=2335556851
 
 
-# MAKE A PATCH FOR
+# MAKE A (COMPATIBILITY) PATCH FOR
 
 (bc they are still active)
 
@@ -52,6 +54,8 @@ jasonpepe's Psionic Species Expansion - https://steamcommunity.com/workshop/file
 Laan portraits - https://steamcommunity.com/sharedfiles/filedetails/?id=2958568471 
 
 Lord of Rigel shipset - https://steamcommunity.com/sharedfiles/filedetails/?id=3012826498
+
+Distant Stars Overhaul & Playable Nanite Machines - https://steamcommunity.com/workshop/filedetails/?id=1971940221
 
 # JUST COOL MODS, BUT DONT ASSIMILATE
 
