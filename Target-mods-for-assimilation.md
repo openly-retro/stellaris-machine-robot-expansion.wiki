@@ -41,8 +41,20 @@ Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfil
 
 # MAKE A PATCH FOR
 
+(bc they are still active)
+
 AA's Cyborg Ascendance (3.4) - https://steamcommunity.com/workshop/filedetails/?id=2845034078
 
 AA's Cyborgs Species Pack - https://steamcommunity.com/workshop/filedetails/?id=2848382232
 
 jasonpepe's Psionic Species Expansion - https://steamcommunity.com/workshop/filedetails/?id=2461999384
+
+Laan portraits - https://steamcommunity.com/sharedfiles/filedetails/?id=2958568471 
+
+Lord of Rigel shipset - https://steamcommunity.com/sharedfiles/filedetails/?id=3012826498
+
+# JUST COOL MODS, BUT DONT ASSIMILATE
+
+gas species - https://steamcommunity.com/sharedfiles/filedetails/?id=2974645429
+
+amoebas and more - https://steamcommunity.com/sharedfiles/filedetails/?id=2668940853
