@@ -28,6 +28,8 @@ tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&s
 
 Ancient Ship Type - https://steamcommunity.com/sharedfiles/filedetails/?id=689858852
 
+Arkchitecture Shipsets [Archived] - https://steamcommunity.com/sharedfiles/filedetails/?id=2379282804
+
 # CITYSETS
 
 ALPHA ASH CityScapes (2.0/2.1) - https://steamcommunity.com/sharedfiles/filedetails/?id=1314648742&searchtext=
@@ -35,3 +37,10 @@ ALPHA ASH CityScapes (2.0/2.1) - https://steamcommunity.com/sharedfiles/filedeta
 # SPECIES
 
 Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfiles/filedetails/?id=2335556851
+
+
+# MAKE A PATCH FOR
+
+AA's Cyborg Ascendance (3.4) - https://steamcommunity.com/workshop/filedetails/?id=2845034078
+
+AA's Cyborgs Species Pack - https://steamcommunity.com/workshop/filedetails/?id=2848382232
