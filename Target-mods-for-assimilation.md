@@ -20,6 +20,8 @@ synthetic ai traits - https://steamcommunity.com/sharedfiles/filedetails/?id=940
 
 Mythos Simulacrum Portrait Pack - if it doesnt contain copyright art - https://steamcommunity.com/sharedfiles/filedetails/?id=1313214123&searchtext=
 
+Mechroids 2 Ultimate Patch - https://steamcommunity.com/sharedfiles/filedetails/?id=2777287289
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
@@ -29,3 +31,7 @@ Ancient Ship Type - https://steamcommunity.com/sharedfiles/filedetails/?id=68985
 # CITYSETS
 
 ALPHA ASH CityScapes (2.0/2.1) - https://steamcommunity.com/sharedfiles/filedetails/?id=1314648742&searchtext=
+
+# SPECIES
+
+Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfiles/filedetails/?id=2335556851
