@@ -90,3 +90,10 @@ log = "Clicked Leader Assembly button. Want to deduct [This.xvcv_mdlc_leader_mak
 # Gestalt node portraits
 
 located in \Stellaris\gfx\models\portraits\paragon 
+
+
+# Amenities vs CG
+
+Amenities: services like libraries, gym, laundromat, school
+
+Consumer goods: soap, tools, clothing
