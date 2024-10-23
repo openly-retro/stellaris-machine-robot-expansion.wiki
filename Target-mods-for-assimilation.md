@@ -34,6 +34,10 @@ Animated Drone Portraits - https://steamcommunity.com/sharedfiles/filedetails/?i
 
 Old Unbidden Portraits - https://steamcommunity.com/sharedfiles/filedetails/?id=2602229885
 
+Speischeese Custom Machines Static Portaits - https://steamcommunity.com/sharedfiles/filedetails/?id=1154143998
+
+Speischeese Custom Machines Animated Portaits - https://steamcommunity.com/sharedfiles/filedetails/?id=1169327635
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
@@ -74,3 +78,5 @@ gas species - https://steamcommunity.com/sharedfiles/filedetails/?id=2974645429
 amoebas and more - https://steamcommunity.com/sharedfiles/filedetails/?id=2668940853
 
 machine ponies lol - https://steamcommunity.com/sharedfiles/filedetails/?id=2555764020 
+
+machine cow?? "robot cow returned" - https://steamcommunity.com/sharedfiles/filedetails/?id=2602229885 
