@@ -54,6 +54,12 @@ ALPHA ASH CityScapes (2.0/2.1) - https://steamcommunity.com/sharedfiles/filedeta
 
 Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfiles/filedetails/?id=2335556851
 
+# OTHER ART
+
+Machine World Tile Fix (for Stellaris 2.1) - https://steamcommunity.com/sharedfiles/filedetails/?id=1314498895
+
+
+
 
 # MAKE A (COMPATIBILITY) PATCH FOR
 
