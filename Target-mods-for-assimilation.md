@@ -72,3 +72,5 @@ Distant Stars Overhaul & Playable Nanite Machines - https://steamcommunity.com/w
 gas species - https://steamcommunity.com/sharedfiles/filedetails/?id=2974645429
 
 amoebas and more - https://steamcommunity.com/sharedfiles/filedetails/?id=2668940853
+
+machine ponies lol - https://steamcommunity.com/sharedfiles/filedetails/?id=2555764020 
