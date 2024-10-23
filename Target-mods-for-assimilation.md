@@ -24,6 +24,12 @@ Mechroids 2 Ultimate Patch - https://steamcommunity.com/sharedfiles/filedetails/
 
 Androids Expanded (v3.12.*) - cant tell if it's still active - https://steamcommunity.com/sharedfiles/filedetails/?id=3243648029
 
+Phlegmagicus Animated Machine Portraits - https://steamcommunity.com/sharedfiles/filedetails/?id=2964569161
+
+Glub Glub - Fishbowl Portraits - https://steamcommunity.com/sharedfiles/filedetails/?id=2515616083
+
+
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
