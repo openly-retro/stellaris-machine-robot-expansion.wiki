@@ -30,6 +30,10 @@ Glub Glub - Fishbowl Portraits - https://steamcommunity.com/sharedfiles/filedeta
 
 Household Robotics Species - https://steamcommunity.com/sharedfiles/filedetails/?id=2357932001
 
+Animated Drone Portraits - https://steamcommunity.com/sharedfiles/filedetails/?id=1197587509
+
+Old Unbidden Portraits - https://steamcommunity.com/sharedfiles/filedetails/?id=2602229885
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
