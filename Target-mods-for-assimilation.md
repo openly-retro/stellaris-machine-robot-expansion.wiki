@@ -62,6 +62,8 @@ Machine World Tile Fix (for Stellaris 2.1) - https://steamcommunity.com/sharedfi
 
 buildable amoebas - https://steamcommunity.com/sharedfiles/filedetails/?id=2200644779
 
+Xenon race (cyborg) with tech, etc - https://steamcommunity.com/sharedfiles/filedetails/?id=827388315
+
 
 # MAKE A (COMPATIBILITY) PATCH FOR
 
