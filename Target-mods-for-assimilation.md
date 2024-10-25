@@ -58,7 +58,9 @@ Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfil
 
 Machine World Tile Fix (for Stellaris 2.1) - https://steamcommunity.com/sharedfiles/filedetails/?id=1314498895
 
+# GAMEPLAY FEATURES
 
+buildable amoebas - https://steamcommunity.com/sharedfiles/filedetails/?id=2200644779
 
 
 # MAKE A (COMPATIBILITY) PATCH FOR
