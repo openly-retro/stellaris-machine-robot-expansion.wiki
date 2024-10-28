@@ -60,11 +60,16 @@ Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfil
 
 Machine World Tile Fix (for Stellaris 2.1) - https://steamcommunity.com/sharedfiles/filedetails/?id=1314498895
 
+armies and attachments -- has interesting icons - https://steamcommunity.com/sharedfiles/filedetails/?id=872219251
+
+
 # GAMEPLAY FEATURES
 
 buildable amoebas - https://steamcommunity.com/sharedfiles/filedetails/?id=2200644779
 
 Xenon race (cyborg) with tech, etc - https://steamcommunity.com/sharedfiles/filedetails/?id=827388315
+
+ships without flt don't need upkeep - https://steamcommunity.com/sharedfiles/filedetails/?id=809596778
 
 # MEGASTRUCTURES
 
