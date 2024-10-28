@@ -75,6 +75,8 @@ ships without flt don't need upkeep - https://steamcommunity.com/sharedfiles/fil
 
 Robot civic-Paperclip Maximizer - https://steamcommunity.com/sharedfiles/filedetails/?id=1270179464
 
+Machine Unit Recycler - https://steamcommunity.com/sharedfiles/filedetails/?id=1213264202
+
 # MEGASTRUCTURES
 
 Stellar Catalyst - https://steamcommunity.com/sharedfiles/filedetails/?id=1082567073
