@@ -40,6 +40,8 @@ Speischeese Custom Machines Animated Portaits - https://steamcommunity.com/share
 
 Synthetics - Nefalem  https://steamcommunity.com/sharedfiles/filedetails/?id=1292471671
 
+Viskal: Legacy. (2.1.0 Compatible!) (look at the other packs from ths author too) - https://steamcommunity.com/sharedfiles/filedetails/?id=1404780680
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
