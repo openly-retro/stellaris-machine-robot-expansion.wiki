@@ -50,6 +50,8 @@ Arkchitecture Shipsets [Archived] - https://steamcommunity.com/sharedfiles/filed
 
 ALPHA ASH CityScapes (2.0/2.1) - https://steamcommunity.com/sharedfiles/filedetails/?id=1314648742&searchtext=
 
+Big Pixel's rooms - https://steamcommunity.com/sharedfiles/filedetails/?id=905437345
+
 # SPECIES
 
 Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfiles/filedetails/?id=2335556851
@@ -63,6 +65,10 @@ Machine World Tile Fix (for Stellaris 2.1) - https://steamcommunity.com/sharedfi
 buildable amoebas - https://steamcommunity.com/sharedfiles/filedetails/?id=2200644779
 
 Xenon race (cyborg) with tech, etc - https://steamcommunity.com/sharedfiles/filedetails/?id=827388315
+
+# MEGASTRUCTURES
+
+Stellar Catalyst - https://steamcommunity.com/sharedfiles/filedetails/?id=1082567073
 
 
 # MAKE A (COMPATIBILITY) PATCH FOR
