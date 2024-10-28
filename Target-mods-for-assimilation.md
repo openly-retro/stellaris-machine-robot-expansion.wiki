@@ -73,6 +73,8 @@ Xenon race (cyborg) with tech, etc - https://steamcommunity.com/sharedfiles/file
 
 ships without flt don't need upkeep - https://steamcommunity.com/sharedfiles/filedetails/?id=809596778
 
+Robot civic-Paperclip Maximizer - https://steamcommunity.com/sharedfiles/filedetails/?id=1270179464
+
 # MEGASTRUCTURES
 
 Stellar Catalyst - https://steamcommunity.com/sharedfiles/filedetails/?id=1082567073
