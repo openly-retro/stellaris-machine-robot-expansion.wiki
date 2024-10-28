@@ -38,6 +38,8 @@ Speischeese Custom Machines Static Portaits - https://steamcommunity.com/sharedf
 
 Speischeese Custom Machines Animated Portaits - https://steamcommunity.com/sharedfiles/filedetails/?id=1169327635
 
+Synthetics - Nefalem  https://steamcommunity.com/sharedfiles/filedetails/?id=1292471671
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
