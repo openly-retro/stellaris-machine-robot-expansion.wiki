@@ -52,6 +52,8 @@ pallid - https://steamcommunity.com/sharedfiles/filedetails/?id=688294178
 
 space elves - https://steamcommunity.com/sharedfiles/filedetails/?id=683214348
 
+butterflies (these are so pretty) - https://steamcommunity.com/sharedfiles/filedetails/?id=1743696372
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
@@ -122,6 +124,7 @@ Distant Stars Overhaul & Playable Nanite Machines - https://steamcommunity.com/w
 
 Psionics Tri-Expanded - https://steamcommunity.com/sharedfiles/filedetails/?id=3318155592 (but missing psionic ships.. ?)
 
+Playable Fallen Empire - https://steamcommunity.com/sharedfiles/filedetails/?id=1624894040
 
 # JUST COOL MODS, BUT DONT ASSIMILATE
 
