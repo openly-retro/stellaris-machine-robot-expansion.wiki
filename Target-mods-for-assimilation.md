@@ -50,6 +50,8 @@ dryads -  https://steamcommunity.com/sharedfiles/filedetails/?id=1396083450
 
 pallid - https://steamcommunity.com/sharedfiles/filedetails/?id=688294178
 
+space elves - https://steamcommunity.com/sharedfiles/filedetails/?id=683214348
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
