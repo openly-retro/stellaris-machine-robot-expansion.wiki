@@ -120,6 +120,9 @@ Lord of Rigel shipset - https://steamcommunity.com/sharedfiles/filedetails/?id=3
 
 Distant Stars Overhaul & Playable Nanite Machines - https://steamcommunity.com/workshop/filedetails/?id=1971940221
 
+Psionics Tri-Expanded - https://steamcommunity.com/sharedfiles/filedetails/?id=3318155592 (but missing psionic ships.. ?)
+
+
 # JUST COOL MODS, BUT DONT ASSIMILATE
 
 gas species - https://steamcommunity.com/sharedfiles/filedetails/?id=2974645429
