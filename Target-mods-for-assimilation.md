@@ -48,6 +48,8 @@ BLOBS - https://steamcommunity.com/sharedfiles/filedetails/?id=1496687667
 
 dryads -  https://steamcommunity.com/sharedfiles/filedetails/?id=1396083450
 
+pallid - https://steamcommunity.com/sharedfiles/filedetails/?id=688294178
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
@@ -125,6 +127,8 @@ machine cow?? "robot cow returned" - https://steamcommunity.com/sharedfiles/file
 GAPS: Gwen's Additional Play Styles 3 - https://steamcommunity.com/sharedfiles/filedetails/?id=2332313037
 
 Immersive Galaxy - Nuclear Fire - https://steamcommunity.com/sharedfiles/filedetails/?id=1412637064
+
+carrot icon - https://steamcommunity.com/sharedfiles/filedetails/?id=1496546288&searchtext=
 
 # HISTORICAL
 
