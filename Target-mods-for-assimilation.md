@@ -60,6 +60,8 @@ Ancient Ship Type - https://steamcommunity.com/sharedfiles/filedetails/?id=68985
 
 Arkchitecture Shipsets [Archived] - https://steamcommunity.com/sharedfiles/filedetails/?id=2379282804
 
+custom dreadnaught - https://steamcommunity.com/sharedfiles/filedetails/?id=1660850897
+
 # CITYSETS
 
 ALPHA ASH CityScapes (2.0/2.1) - https://steamcommunity.com/sharedfiles/filedetails/?id=1314648742&searchtext=
