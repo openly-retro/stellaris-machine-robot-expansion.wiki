@@ -66,6 +66,8 @@ ALPHA ASH CityScapes (2.0/2.1) - https://steamcommunity.com/sharedfiles/filedeta
 
 Big Pixel's rooms - https://steamcommunity.com/sharedfiles/filedetails/?id=905437345
 
+classic buildings - https://steamcommunity.com/sharedfiles/filedetails/?id=1615437945
+
 # SPECIES
 
 Holosphere Rising Reloaded 2.8.* (cyborg) - https://steamcommunity.com/sharedfiles/filedetails/?id=2335556851
