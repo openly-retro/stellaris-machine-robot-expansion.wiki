@@ -42,6 +42,12 @@ Synthetics - Nefalem  https://steamcommunity.com/sharedfiles/filedetails/?id=129
 
 Viskal: Legacy. (2.1.0 Compatible!) (look at the other packs from ths author too) - https://steamcommunity.com/sharedfiles/filedetails/?id=1404780680
 
+## BIO-PORTRAITS
+
+BLOBS - https://steamcommunity.com/sharedfiles/filedetails/?id=1496687667
+
+dryads -  https://steamcommunity.com/sharedfiles/filedetails/?id=1396083450
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
@@ -81,6 +87,10 @@ Machine Unit Recycler - https://steamcommunity.com/sharedfiles/filedetails/?id=1
 
 Important Homeworlds - https://steamcommunity.com/sharedfiles/filedetails/?id=1320375507
 
+SPEED DIAL
+
+
+
 # MEGASTRUCTURES
 
 Stellar Catalyst - https://steamcommunity.com/sharedfiles/filedetails/?id=1082567073
@@ -113,6 +123,8 @@ machine ponies lol - https://steamcommunity.com/sharedfiles/filedetails/?id=2555
 machine cow?? "robot cow returned" - https://steamcommunity.com/sharedfiles/filedetails/?id=2602229885 
 
 GAPS: Gwen's Additional Play Styles 3 - https://steamcommunity.com/sharedfiles/filedetails/?id=2332313037
+
+Immersive Galaxy - Nuclear Fire - https://steamcommunity.com/sharedfiles/filedetails/?id=1412637064
 
 # HISTORICAL
 
