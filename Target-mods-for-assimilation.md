@@ -54,6 +54,8 @@ space elves - https://steamcommunity.com/sharedfiles/filedetails/?id=683214348
 
 butterflies (these are so pretty) - https://steamcommunity.com/sharedfiles/filedetails/?id=1743696372
 
+arthropods - https://steamcommunity.com/sharedfiles/filedetails/?id=1198683782
+
 # SHIPSETS
 
 tall white - https://steamcommunity.com/sharedfiles/filedetails/?id=1311445041&searchtext=
