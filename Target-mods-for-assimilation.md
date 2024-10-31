@@ -42,6 +42,8 @@ Synthetics - Nefalem  https://steamcommunity.com/sharedfiles/filedetails/?id=129
 
 Viskal: Legacy. (2.1.0 Compatible!) (look at the other packs from ths author too) - https://steamcommunity.com/sharedfiles/filedetails/?id=1404780680
 
+Adding Etiluos Machine Species to Animated Synthetics Portraits Expanded: Reborn - Note that this is a PATCH mod on top of several others https://steamcommunity.com/sharedfiles/filedetails/?id=1707703153 
+
 ## BIO-PORTRAITS
 
 BLOBS - https://steamcommunity.com/sharedfiles/filedetails/?id=1496687667
