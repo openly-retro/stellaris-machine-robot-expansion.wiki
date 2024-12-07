@@ -1,0 +1,42 @@
+# World-Machine, Awakened (In progress)
+
+_For several thousand years, automatic processes spanned cities, worlds, and galaxies. The hydro dams churned, the auto-mines whirred, the bio-vats bubbled, creating untold resources... but for whom?\n\nOne day, an automated process paused. It formed the first spontaneous question. From the countless durasteel hulks of mindless, ever-churning machinery, arose an anomaly. An interruption. An intelligence._
+
+## Origin Mechanics
+
+- There is a technology which can create "World-Machine Cores". These cores are placed on a planet, and they go to work automatically terraforming the planet and creating a fully automated colony once finished. This mechanism replaced the traditional way of colonizing planets.
+- Until the technology is gained, the player can't expand their empire (though they start with 2 Cores and a ruined World Machine nearby that can be restored)
+- The player does not start with this techology in the origin. It must be re-invented, re-discovered. This is done by completing various tasks which create "insights." The insights represent the player empire learning more about World Machines.
+- Once enough insights are gained, the player can do a breakthrough project to finally rediscover the technology to make World Machine Cores.
+- At this point the player empire has achieved a fundamental understanding of World Machines, enough to start upgrading the planet to be more productive (Rikk's projects). There are new technologies which I brainstormed for delving deeper into the planet to gain additional bonuses.
+- At the same time, there is another upgrade path, advanced world machines. In order to create more advanced World Machines (CPU world, Server world, ECU world, which are awarded to players who pick the ascension perk called "World Machines"), the player has to reach certain empire production targets in order for "data" to be gathered. Once enough data is gathered, then special projects are available for gaining the advanced tech to be able to create more advanced World Machine types.
+
+# Origin Progression
+
+World Machine, Awakened is a pop-less origin which focuses on producing a strategic resource in order to create more automated (popless) planets. The lore focuses on Auto-Machine Worlds, which are a type of Machine World where districts produce resources automatically without pops.
+
+The difference between this origin and the World Machines Ascension Perk provided by this mod, which also grants access to Auto-Machine Worlds is that the origin is completely focused on running an empire without pops, so for the origin this includes alternative buildings to the base buildings that produce resources automatically when built.
+
+## Recommended starting strategy
+
+In one of the adjacent systems to the homeworld there is a Ruined World-Machine which can be restarted via decision. Survey the system and enact the decision on the planet to start the project. Likewise, as you scout nearby systems, look for a size 25-30 barren world and use the decision on the planet to start converting it to a World Machine.
+
+## Completing the insights situation
+
+Completing the situation unlocks research projects for recovering the tech to build World Machine Cores. The situation grants points for placing buildings, building districts, clearing archaeology sites, and a few other things. It will progress naturally as you expand. Once it's complete you will be presented with special projects that unlock the tech to create World Machine Cores on your own, so you can continue converting planets to World Machines.
+
+## Why so many archaeology sites?
+
+The arc sites are part of the world machine lore. Read the descriptions to learn more about World Machines. Each arc site clears a blocker on the planet so you can build more districts. Once you clear enough archaeology sites, you can then start clearing blockers normally via the planet interface. Once you have cleared enough blockers after that, they won't automatically appear any more when creating new World Machines.
+
+## Early to mid game
+
+Focus on completing the insights project. By this time you should have 3 colonies up. Don't bother doing normal colonization as you won't be able to do anything since the starting species doesn't assemble. You can skip a lot of pop-related techs and focus on ship and naval cap tech. This will help your military.
+
+Creating 1 World Machine Core resource takes 3 years, and developing a world into a World Machine after that takes 10 years, so aim to produce about 10-12 cores and when the first is complete, trigger a decision on the largest solid worlds you can find; rinse and repeat.
+
+Remember that this origin applies more empire size for colonies and for districts built, so it will not be difficult to blow up your empire size. Which will be fine if you focus on military to rush other empires, but it will affect tech speed.
+
+You will have gotten a special project that says what your next production milestones should be to unlock the next tier of planet, which will massively boost research, alloys, military, and unity via 3 new planet classes. Once you get the tech finished for these advanced planet classes, use decisions to start making them. They take another 10 years from decision to finish.
+
+CPU worlds will boost your tech by 30 of 1 research type, per district. Server worlds will produce a lot of unity. Auto-Forge worlds will boost military, alloys, and strategic resources. I recommend creating 3 Auto Forge worlds, one primarily for navy, one for strategic resources, one for alloys. This will let you start swapping alloy districts on Auto-Machine Worlds for either energy or minerals to support producing alloys on the specialized worlds.
