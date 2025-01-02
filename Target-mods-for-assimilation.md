@@ -130,6 +130,8 @@ Psionics Tri-Expanded - https://steamcommunity.com/sharedfiles/filedetails/?id=3
 
 Playable Fallen Empire - https://steamcommunity.com/sharedfiles/filedetails/?id=1624894040
 
+Contingency Core 1A6F - https://steamcommunity.com/sharedfiles/filedetails/?id=3389716865 
+
 # JUST COOL MODS, BUT DONT ASSIMILATE
 
 gas species - https://steamcommunity.com/sharedfiles/filedetails/?id=2974645429
