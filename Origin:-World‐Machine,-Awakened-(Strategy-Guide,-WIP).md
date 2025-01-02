@@ -1,6 +1,8 @@
 # World-Machine, Awakened (In progress)
 
-_For several thousand years, automatic processes spanned cities, worlds, and galaxies. The hydro dams churned, the auto-mines whirred, the bio-vats bubbled, creating untold resources... but for whom?\n\nOne day, an automated process paused. It formed the first spontaneous question. From the countless durasteel hulks of mindless, ever-churning machinery, arose an anomaly. An interruption. An intelligence._
+_For several thousand years, automatic processes spanned cities, worlds, and galaxies. The hydro dams churned, the auto-mines whirred, the bio-vats bubbled, creating untold resources... but for whom?_
+
+_One day, an automated process paused. It formed the first spontaneous question. From the countless durasteel hulks of mindless, ever-churning machinery, arose an anomaly. An interruption. An intelligence._
 
 ## Origin Mechanics
 
