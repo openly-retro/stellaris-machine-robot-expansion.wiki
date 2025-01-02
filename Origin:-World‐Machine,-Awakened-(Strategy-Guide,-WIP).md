@@ -31,6 +31,21 @@ Completing the situation unlocks research projects for recovering the tech to bu
 
 The arc sites are part of the world machine lore. Read the descriptions to learn more about World Machines. Each arc site clears a blocker on the planet so you can build more districts. Once you clear enough archaeology sites, you can then start clearing blockers normally via the planet interface. Once you have cleared enough blockers after that, they won't automatically appear any more when creating new World Machines.
 
+## Auto-Buildings
+
+There are new auto-buildings added via the origin:
+
+- Auto-Mining buildings (1-5): Produce mining resources without pops. Requires Engineering research upkeep
+- Auto-Generator buildings (1-5): Produce energy. Has 5 tiers. Requires Physics research upkeep
+- Auto-Nutrient Vat (1-5): Produces food. Has 5 tiers. Requires Society research upkeep.
+- Auto-Fractal Generator (1-5): Produces Science Research. Has several tiers
+- Auto-Unity (1-3): Produces unity
+
+(Documentation in progress)
+
+
+# Meta guide (spoiler alert)
+
 ## Early to mid game
 
 Focus on completing the insights project. By this time you should have 3 colonies up. Don't bother doing normal colonization as you won't be able to do anything since the starting species doesn't assemble. You can skip a lot of pop-related techs and focus on ship and naval cap tech. This will help your military.
