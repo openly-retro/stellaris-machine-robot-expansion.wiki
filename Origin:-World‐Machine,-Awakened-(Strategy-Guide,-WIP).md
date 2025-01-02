@@ -4,6 +4,12 @@ _For several thousand years, automatic processes spanned cities, worlds, and gal
 
 _One day, an automated process paused. It formed the first spontaneous question. From the countless durasteel hulks of mindless, ever-churning machinery, arose an anomaly. An interruption. An intelligence._
 
+# Origin Description
+
+World Machine, Awakened is a pop-less origin which focuses on producing a strategic resource in order to create more automated (popless) planets. The lore focuses on Auto-Machine Worlds, which are a type of Machine World where districts produce resources automatically without pops.
+
+The difference between this origin and the World Machines Ascension Perk provided by this mod, which also grants access to Auto-Machine Worlds is that the origin is completely focused on running an empire without pops, so for the origin this includes alternative buildings to the base buildings that produce resources automatically when built.
+
 ## Origin Mechanics
 
 - There is a technology which can create "World-Machine Cores". These cores are placed on a planet, and they go to work automatically terraforming the planet and creating a fully automated colony once finished. This mechanism replaced the traditional way of colonizing planets.
@@ -12,12 +18,6 @@ _One day, an automated process paused. It formed the first spontaneous question.
 - Once enough insights are gained, the player can do a breakthrough project to finally rediscover the technology to make World Machine Cores.
 - At this point the player empire has achieved a fundamental understanding of World Machines, enough to start upgrading the planet to be more productive (Rikk's projects). There are new technologies which I brainstormed for delving deeper into the planet to gain additional bonuses.
 - At the same time, there is another upgrade path, advanced world machines. In order to create more advanced World Machines (CPU world, Server world, ECU world, which are awarded to players who pick the ascension perk called "World Machines"), the player has to reach certain empire production targets in order for "data" to be gathered. Once enough data is gathered, then special projects are available for gaining the advanced tech to be able to create more advanced World Machine types.
-
-# Origin Progression
-
-World Machine, Awakened is a pop-less origin which focuses on producing a strategic resource in order to create more automated (popless) planets. The lore focuses on Auto-Machine Worlds, which are a type of Machine World where districts produce resources automatically without pops.
-
-The difference between this origin and the World Machines Ascension Perk provided by this mod, which also grants access to Auto-Machine Worlds is that the origin is completely focused on running an empire without pops, so for the origin this includes alternative buildings to the base buildings that produce resources automatically when built.
 
 ## Recommended starting strategy
 
