@@ -1,6 +1,6 @@
 # Code formatting
 
-- Indent by 4 spaces
+- Indent by 4 spaces. Do not mix tabs and spaces.
 - Prefer expanding blocks over one-liners, unless there are a lot of the same kind of effect / invocation, in which it's fine to use one-liners
 - First line inside any effect or trigger should explain what it does
 
@@ -14,7 +14,7 @@ Example:
 
 `oxr_mdlc_planet_check_district_armies_full`
 
-You know by looking at this that it should be run in the planet scope.
+You know by looking at this that it should be run in the planet scope, and who to poke if it's not working.
 
 # Optimization
 
