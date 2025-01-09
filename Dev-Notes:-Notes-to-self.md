@@ -97,3 +97,10 @@ located in \Stellaris\gfx\models\portraits\paragon
 Amenities: services like libraries, gym, laundromat, school
 
 Consumer goods: soap, tools, clothing
+
+# this is great news
+
+I *finally* figured out how XVCV's original system for world machines, the heating/cooling penalty/bonus, works.
+no custom planet modifier is needed because xvcv_mdlc_world_machines_districts is declared in economic categories.
+each district has a triggered modifier that increments/decrements the `mult` for the economic category..
+that is how the world-machine districts decrease output and cooling districts increase it.
