@@ -19,6 +19,8 @@ The difference between this origin and the World Machines Ascension Perk provide
 - At this point the player empire has achieved a fundamental understanding of World Machines, enough to start upgrading the planet to be more productive (Rikk's projects). There are new technologies which I brainstormed for delving deeper into the planet to gain additional bonuses.
 - At the same time, there is another upgrade path, advanced world machines. In order to create more advanced World Machines (CPU world, Server world, ECU world, which are awarded to players who pick the ascension perk called "World Machines"), the player has to reach certain empire production targets in order for "data" to be gathered. Once enough data is gathered, then special projects are available for gaining the advanced tech to be able to create more advanced World Machine types.
 
+# Spoilers beyond this point
+
 ## Recommended starting strategy
 
 In one of the adjacent systems to the homeworld there is a Ruined World-Machine which can be restarted via decision. Survey the system and enact the decision on the planet to start the project. Likewise, as you scout nearby systems, look for a size 25-30 barren world and use the decision on the planet to start converting it to a World Machine.
