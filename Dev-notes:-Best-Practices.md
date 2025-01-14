@@ -37,3 +37,7 @@ Example: If the last district destroyed on a planet was one in a list, then run 
 **Performant solution**: on district destroyed, fire a custom on_action that links to the desired event
 
 Reasoning: While iterating over a list is fine, it is still O(n) time complexity. Arguably, a very small list of 10 items is not worth refactoring. However, firing an event directly from district on_destroyed block is O(1)
+
+# Image export
+
+- Decisions: RGBA8 uncompressed, otherwise, border pixel glitches occur
