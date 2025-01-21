@@ -12,23 +12,48 @@ The difference between this origin and the World Machines Ascension Perk provide
 
 The origin includes many new technologies, automated versions of nearly every vanilla building, many projects, events, and lots and lots of lore text.
 
-## Starting off
+# Starting off
 
 This origin has an active situation log with guides for players and tasks to do at game start. Get familiar with the background of the empire via the Databank.
 
-### World-Machine Automaton
+## World-Machine Automaton
 
 Automatons are not useful on World-Machines since everything is automated. They do not assemble like other Machine species.
 
 ![image](https://github.com/user-attachments/assets/0e55e9b4-b672-48a6-a6b5-f98fb3a6a37c)
 
 
-### Specialized for Auto-Machine Worlds
+## Specialized for Auto-Machine Worlds
 
 They are uniquely built for these worlds and have serious trouble functioning on other types of worlds as the infrastructure is not there to support them.
 
 ![image](https://github.com/user-attachments/assets/37b9d60c-dcc0-4d20-9160-22e4cbdccbdd)
 
+## Primary Goal
+
+The first goal is to accumulate information about World-Machines. The empire itself lacks knowledge, even though it arose into being on one.
+
+![image](https://github.com/user-attachments/assets/cbebfc2c-31fe-4617-a592-d0044c7a12a5)
+
+A critical amount of insights are needed to approximate reverse engineering a World-Machine Core and recovering the technology.
+
+![image](https://github.com/user-attachments/assets/177a47b6-b1eb-466f-8175-11241728a8db)
+
+### Secondary goals
+
+Expand the empire.
+
+![image](https://github.com/user-attachments/assets/24bc27ef-7fd8-451e-bae2-ea8f00181443)
+
+Study Planetary Defects
+
+![image](https://github.com/user-attachments/assets/d8155eef-980c-4782-b8ff-f9feb49719b9)
+
+## Lore and milestones
+
+Visit the empire databank
+
+![image](https://github.com/user-attachments/assets/447a3f8c-aa1f-46d9-b1d5-95768882488f)
 
 
 ## Origin Mechanics
