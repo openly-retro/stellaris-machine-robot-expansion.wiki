@@ -14,7 +14,7 @@ The origin includes many new technologies, automated versions of nearly every va
 
 # Starting off
 
-This origin has an active situation log with guides for players and tasks to do at game start. Get familiar with the background of the empire via the Databank.
+This origin has an active situation log with guides for players and tasks to do at game start. Take time to get familiar with the background of the empire via the Databank.
 
 ## World-Machine Automaton
 
@@ -56,32 +56,44 @@ Visit the empire databank for a complete overview of the empire's origins, and a
 
 ![image](https://github.com/user-attachments/assets/9ffd42cb-9371-480d-ae81-03f0b9fec70c)
 
-## Visiting Home
+
+
+# Visiting Home
 
 Every World-Machine planet has its installation date stamped in the Info-Bank modifier. It includes concept information and data about total World-Machine Core resources stored, if any.
 
 ![image](https://github.com/user-attachments/assets/04406fb0-d92e-411c-b895-53fb378f8140)
 
+## World-Machines aren't perfect
+
+There will be some defects that need to be cleared. They block construction progress on the world, and can be dug out by empire archaeologists.
+
+![image](https://github.com/user-attachments/assets/28c98503-5058-4bcc-9ef9-7e4f3e3ed37b)
+
 
 ## Pop-less buildings
 
-Many new buildings can be built exclusively on World-Machines. The building will be named "Auto-" (something) and there will be blue text at the description.
+Many new buildings can be built exclusively on World-Machines. The building will be named "Auto-" (something) and there will be blue text at the description. _Most vanilla buildings have a pop-less equivalent._
+
+![image](https://github.com/user-attachments/assets/c10af97e-608f-4976-a679-ed0a632f8fca)
+
 
 ## Fractal-Powered Research
 
 The Auto-Fractal Algorithm building has several upgrades and produces all physics research and services needed in the empire.
 
+![image](https://github.com/user-attachments/assets/cbc1f753-7b9d-48e1-8112-c9b7a1631fcb)
 
 
 ### Auto-Resource buildings require science services
 
 On World-Machine planets, some buildings can produce resources automatically. However, in order to maintain them, science services upkeep is required, and upkeep increases when these buildings are upgraded.
 
-| Building | Produces | Operational Services required |
-|----|----|----|
-| Auto-Generator | Energy | Physics services |
-| Auto-Bore | Minerals | Engineering services |
-| Auto-Nutrient Vat | Food | Society services |
+| Building | Produces | Operational Services required | Blueprint | 
+|----|----|----|----|
+| Auto-Generator | Energy | Physics services | ![image](https://github.com/user-attachments/assets/0df12ef5-35d8-4817-8c9b-c19c2c09ecbb) |
+| Auto-Bore | Minerals | Engineering services | ![image](https://github.com/user-attachments/assets/7bb1e122-8074-4d4d-80dc-f8cf951b607d) |
+| Auto-Nutrient Vat | Food | Society services | ![image](https://github.com/user-attachments/assets/8794dbdb-49b3-4a11-bb6c-e77730c498cc) |
 
 # Expanding the Empire
 
