@@ -70,8 +70,42 @@ There will be some defects that need to be cleared. They block construction prog
 
 ![image](https://github.com/user-attachments/assets/28c98503-5058-4bcc-9ef9-7e4f3e3ed37b)
 
+# Producing Resources
 
-## Pop-less buildings
+## Auto-Districts (pop-less)
+
+All districts have a slight production bonus (10%) on the empire capital.
+
+Note that the Auto-Industrial district will use Food if the empire has the Organic Reprocessing (catalytic) civic. 
+
+| District | Produces | Blueprint |
+|----|----|----|
+| Auto-Generator | Energy | ![image](https://github.com/user-attachments/assets/e4a0e11b-5c0a-4d7d-8bf9-bbeba401008d) |
+| Auto-Farming Machine | Nutrient-rich biomass (Food) | ![image](https://github.com/user-attachments/assets/50db9a09-526b-4126-bc2f-91097598833e) |
+| Auto-Mining Machine | Raw ores, clays, and other materials used in forging and construction | ![image](https://github.com/user-attachments/assets/bad2176a-9ae7-4768-ae99-05134daedbde) |
+| Auto-Industrial | Alloys, and Consumer Goods if needed | ![image](https://github.com/user-attachments/assets/858ae83d-bc28-48c6-a2b9-dcc57d27989d) |
+
+### Auto-Districts are well-defended
+
+Since Automatons do not fight, all districts are automatically equipped with intrusion defenses.
+
+![image](https://github.com/user-attachments/assets/05844653-e9d3-4155-8370-43887297bb8c)
+
+
+## Automated Capital
+
+The capital is fully automated. It does not provide any jobs, since Automatons do not need to work (are other empires' pops jealous yet?). 
+
+**Research and tradition bonuses will be applied through the capital to all districts and buildings on the planet.**
+
+![image](https://github.com/user-attachments/assets/8126c819-1df9-48cd-a41a-b9025328efd0)
+
+Automatons on the planet may dream in endless sleep while working the **Offline Drone job**.
+
+![image](https://github.com/user-attachments/assets/58b1e0c8-1a63-418a-a7fb-eac1207943b4)
+
+
+## Auto-Buildings (pop-less)
 
 Many new buildings can be built exclusively on World-Machines. The building will be named "Auto-" (something) and there will be blue text at the description. _Most vanilla buildings have a pop-less equivalent._
 
@@ -80,7 +114,7 @@ Many new buildings can be built exclusively on World-Machines. The building will
 
 ## Fractal-Powered Research
 
-The Auto-Fractal Algorithm building has several upgrades and produces all physics research and services needed in the empire.
+The Auto-Fractal Algorithm building has several upgrades and produces all physics research and services needed in the empire. It may be improved / upgraded if certain research is completed.
 
 ![image](https://github.com/user-attachments/assets/cbc1f753-7b9d-48e1-8112-c9b7a1631fcb)
 
