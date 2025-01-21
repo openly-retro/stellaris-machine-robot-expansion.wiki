@@ -10,6 +10,27 @@ World Machine, Awakened is a pop-less origin which focuses on producing a strate
 
 The difference between this origin and the World Machines Ascension Perk provided by this mod, which also grants access to Auto-Machine Worlds is that the origin is completely focused on running an empire without pops, so for the origin this includes alternative buildings to the base buildings that produce resources automatically when built.
 
+The origin includes many new technologies, automated versions of nearly every vanilla building, many projects, events, and lots and lots of lore text.
+
+## Starting off
+
+This origin has an active situation log with guides for players and tasks to do at game start. Get familiar with the background of the empire via the Databank.
+
+### World-Machine Automaton
+
+Automatons are not useful on World-Machines since everything is automated. They do not assemble like other Machine species.
+
+![image](https://github.com/user-attachments/assets/0e55e9b4-b672-48a6-a6b5-f98fb3a6a37c)
+
+
+### Specialized for Auto-Machine Worlds
+
+They are uniquely built for these worlds and have serious trouble functioning on other types of worlds as the infrastructure is not there to support them.
+
+![image](https://github.com/user-attachments/assets/37b9d60c-dcc0-4d20-9160-22e4cbdccbdd)
+
+
+
 ## Origin Mechanics
 
 - There is a technology which can create "World-Machine Cores". These cores are placed on a planet, and they go to work automatically terraforming the planet and creating a fully automated colony once finished. This mechanism replaced the traditional way of colonizing planets.
