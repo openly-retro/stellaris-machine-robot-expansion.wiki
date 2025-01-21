@@ -22,14 +22,13 @@ Automatons are not useful on World-Machines since everything is automated. They 
 
 ![image](https://github.com/user-attachments/assets/0e55e9b4-b672-48a6-a6b5-f98fb3a6a37c)
 
-
-## Specialized for Auto-Machine Worlds
+### Specialized for Auto-Machine Worlds
 
 They are uniquely built for these worlds and have serious trouble functioning on other types of worlds as the infrastructure is not there to support them.
 
 ![image](https://github.com/user-attachments/assets/37b9d60c-dcc0-4d20-9160-22e4cbdccbdd)
 
-## Primary Goal
+## Primary Goals
 
 The first goal is to accumulate information about World-Machines. The empire itself lacks knowledge, even though it arose into being on one.
 
@@ -39,7 +38,7 @@ A critical amount of insights are needed to approximate reverse engineering a Wo
 
 ![image](https://github.com/user-attachments/assets/177a47b6-b1eb-466f-8175-11241728a8db)
 
-### Secondary goals
+## Secondary goals
 
 Expand the empire.
 
@@ -55,15 +54,47 @@ Visit the empire databank for a complete overview of the empire's origins, and a
 
 ![image](https://github.com/user-attachments/assets/447a3f8c-aa1f-46d9-b1d5-95768882488f)
 
+![image](https://github.com/user-attachments/assets/9ffd42cb-9371-480d-ae81-03f0b9fec70c)
 
-## Origin Mechanics
+## Visiting Home
 
-- There is a technology which can create "World-Machine Cores". These cores are placed on a planet, and they go to work automatically terraforming the planet and creating a fully automated colony once finished. This mechanism replaced the traditional way of colonizing planets.
-- Until the technology is gained, the player can't expand their empire (though they start with 2 Cores and a ruined World Machine nearby that can be restored)
-- The player does not start with this techology in the origin. It must be re-invented, re-discovered. This is done by completing various tasks which create "insights." The insights represent the player empire learning more about World Machines.
-- Once enough insights are gained, the player can do a breakthrough project to finally rediscover the technology to make World Machine Cores.
-- At this point the player empire has achieved a fundamental understanding of World Machines, enough to start upgrading the planet to be more productive (Rikk's projects). There are new technologies which I brainstormed for delving deeper into the planet to gain additional bonuses.
-- At the same time, there is another upgrade path, advanced world machines. In order to create more advanced World Machines (CPU world, Server world, ECU world, which are awarded to players who pick the ascension perk called "World Machines"), the player has to reach certain empire production targets in order for "data" to be gathered. Once enough data is gathered, then special projects are available for gaining the advanced tech to be able to create more advanced World Machine types.
+Every World-Machine planet has its installation date stamped in the Info-Bank modifier. It includes concept information and data about total World-Machine Core resources stored, if any.
+
+![image](https://github.com/user-attachments/assets/04406fb0-d92e-411c-b895-53fb378f8140)
+
+
+## Pop-less buildings
+
+Many new buildings can be built exclusively on World-Machines. The building will be named "Auto-" (something) and there will be blue text at the description.
+
+## Fractal-Powered Research
+
+The Auto-Fractal Algorithm building has several upgrades and produces all physics research and services needed in the empire.
+
+
+
+### Auto-Resource buildings require science services
+
+On World-Machine planets, some buildings can produce resources automatically. However, in order to maintain them, science services upkeep is required, and upkeep increases when these buildings are upgraded.
+
+| Building | Produces | Operational Services required |
+|----|----|----|
+| Auto-Generator | Energy | Physics services |
+| Auto-Bore | Minerals | Engineering services |
+| Auto-Nutrient Vat | Food | Society services |
+
+# Expanding the Empire
+
+Find a habitable world, or Barren planet, and enact the decision from space. It will require a complete World-Machine Core to begin the terraforming and colony deployment phases.
+
+![image](https://github.com/user-attachments/assets/030a8f29-881e-4342-85b8-52d7d7236e32)
+
+## What happened before us?
+
+While surveying, you may encounter ancient mysteries.
+
+![image](https://github.com/user-attachments/assets/9cc5ce38-993f-40b1-a1af-2f2c3b5d532b)
+
 
 # Spoilers beyond this point
 
