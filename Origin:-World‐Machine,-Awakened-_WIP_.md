@@ -64,6 +64,13 @@ Every World-Machine planet has its installation date stamped in the Info-Bank mo
 
 ![image](https://github.com/user-attachments/assets/04406fb0-d92e-411c-b895-53fb378f8140)
 
+## Heart of the Machine
+
+The World-Core sits in a protected area of the planet, and can't be destroyed by bombardments or invasions.
+
+![image](https://github.com/user-attachments/assets/42928b86-ccd2-4465-80ed-96c6dbf5a1a5)
+
+
 ## World-Machines aren't perfect
 
 There will be some defects that need to be cleared. They block construction progress on the world, and can be dug out by empire archaeologists.
