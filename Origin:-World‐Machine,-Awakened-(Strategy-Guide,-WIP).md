@@ -51,7 +51,7 @@ Study Planetary Defects
 
 ## Lore and milestones
 
-Visit the empire databank
+Visit the empire databank for a complete overview of the empire's origins, and as certain milestones are reached, detailed information about those milestones is added here.
 
 ![image](https://github.com/user-attachments/assets/447a3f8c-aa1f-46d9-b1d5-95768882488f)
 
