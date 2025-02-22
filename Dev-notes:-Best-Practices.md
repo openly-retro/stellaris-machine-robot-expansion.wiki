@@ -20,21 +20,25 @@ You know by looking at this that it should be run in the planet scope, and who t
 
 Standard way:
 
-```country_event = {
+```
+country_event = {
 	...
 
 	trigger = {
 		has_ascension_perk = ap_mechromancy
-	}```
+	}
+```
 
 Better:
 
-```country_event = {
+```
+country_event = {
 	...
 
 	trigger = {
 		owner = { has_ascension_perk = ap_mechromancy }
-	}``
+	}
+```
 
 You might say this is more code, more typing, but it is worth it especially in large effects. So.. I am asking you to do this.
 
