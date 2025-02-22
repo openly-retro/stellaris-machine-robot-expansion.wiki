@@ -16,6 +16,30 @@ Example:
 
 You know by looking at this that it should be run in the planet scope, and who to poke if it's not working.
 
+# All effects & triggers must be explicitly scoped where possible
+
+Standard way:
+
+```country_event = {
+	...
+
+	trigger = {
+		has_ascension_perk = ap_mechromancy
+	}```
+
+Better:
+
+```country_event = {
+	...
+
+	trigger = {
+		owner = { has_ascension_perk = ap_mechromancy }
+	}``
+
+You might say this is more code, more typing, but it is worth it especially in large effects. So.. I am asking you to do this.
+
+A few notes: `planet` is a valid scope in `planet` and `owner` is a valid scope in `country`, they refer to themselves, so it's a clean way to be explicit about scope.
+
 # Optimization
 
 ## Use counters over iterators
