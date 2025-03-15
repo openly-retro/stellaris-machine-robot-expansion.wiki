@@ -2,6 +2,10 @@
 
 - using `@prev` or `@scope` at the end of an event_target, or var, will substitute the game's ID for that object 
 
+HOWEVER!!!
+
+localisation does not like `event_target:some_leader@root.var` but it will do `event_target:some_leader_@root_0.some_variable`
+
 ----
 
 # From the Den
