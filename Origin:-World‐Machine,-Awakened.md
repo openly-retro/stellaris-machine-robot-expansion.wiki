@@ -1,4 +1,4 @@
-# World-Machine, Awakened (In progress)
+# World-Machine, Awakened (In active development)
 
 _For several thousand years, automatic processes spanned cities, worlds, and galaxies. The hydro dams churned, the auto-mines whirred, the bio-vats bubbled, creating untold resources... but for whom?_
 
