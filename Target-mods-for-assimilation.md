@@ -22,6 +22,8 @@ Mythos Simulacrum Portrait Pack - if it doesnt contain copyright art - https://s
 
 Mechroids 2 Ultimate Patch - https://steamcommunity.com/sharedfiles/filedetails/?id=2777287289
 
+(original mechroids 2) https://steamcommunity.com/workshop/filedetails/?id=2721977849
+
 Androids Expanded (v3.12.*) - cant tell if it's still active - https://steamcommunity.com/sharedfiles/filedetails/?id=3243648029
 
 Phlegmagicus Animated Machine Portraits - https://steamcommunity.com/sharedfiles/filedetails/?id=2964569161
