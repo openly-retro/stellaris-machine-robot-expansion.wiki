@@ -4,6 +4,8 @@ Spark AI rebellion (I always wanted to be able to ignite an machine uprising and
 
 Sith's Machine World Expansion - https://steamcommunity.com/sharedfiles/filedetails/?id=1160205047
 
+Jingoist Servitor - https://steamcommunity.com/sharedfiles/filedetails/?id=3657775751
+
 # PORTRAITS
 
 Playable Robots (from 2016) - https://steamcommunity.com/sharedfiles/filedetails/?id=681553348
